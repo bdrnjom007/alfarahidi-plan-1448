@@ -803,6 +803,20 @@
       justify-content: space-between;
       font-size: 8.6px;
       color: #57706D; }
+#doc_op .staff-tbl td { padding: 3.1px 6px !important; font-size: 9.1px !important; line-height: 1.32 !important; }
+#doc_op .staff-tbl th { padding: 4.5px 5px !important; font-size: 9.3px !important; }
+#doc_op .comp-wrap { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
+#doc_op .comp-pill { background: #EAF4F1;
+      border: 1px solid #A9CCC1;
+      color: #0B5D4B;
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 9.2px;
+      font-weight: 700; }
+#doc_op .two-col-ul { columns: 2; column-gap: 18px; }
+#doc_op .stat-mini th { font-size: 8.8px !important; padding: 4px 3px !important; }
+#doc_op .stat-mini td { font-size: 9px !important; padding: 4px 3px !important; text-align: center !important; }
+#doc_op .swot-hdr { background: #E9F3F0 !important; color: #0B5D4B !important; font-weight: 800 !important; text-align: center !important; vertical-align: middle !important; font-size: 10.5px !important; }
 /* === doc_fu === */
 #doc_fu .page { width: 297mm;
       height: 210mm;
@@ -1994,7 +2008,7 @@
     </div>
     <nav class="tabs-row">
       <button type="button" class="tab-btn active" data-doc="doc_ev" data-orient="portrait" data-title="ملف الشواهد والنماذج الجاهزة للتطبيق (14 صفحة)" onclick="switchDoc('doc_ev')">الشواهد والنماذج (12)</button>
-<button type="button" class="tab-btn " data-doc="doc_op" data-orient="landscape" data-title="الخطة التشغيلية للمدرسة 1448هـ (8 صفحات — أفقي)" onclick="switchDoc('doc_op')">الخطة التشغيلية</button>
+<button type="button" class="tab-btn " data-doc="doc_op" data-orient="landscape" data-title="الخطة التشغيلية المتكاملة للمدرسة 1448هـ (15 صفحة — أفقي)" onclick="switchDoc('doc_op')">الخطة التشغيلية</button>
 <button type="button" class="tab-btn " data-doc="doc_fu" data-orient="landscape" data-title="ملف متابعة تنفيذ الخطة وبرمجة مهام المدير (12 صفحة — أفقي)" onclick="switchDoc('doc_fu')">متابعة الخطة</button>
 <button type="button" class="tab-btn " data-doc="doc_kit" data-orient="portrait" data-title="حقيبة المسابقات والبطاقات الطلابية والشهادات (14 صفحة)" onclick="switchDoc('doc_kit')">حقيبة المسابقات</button>
 <button type="button" class="tab-btn " data-doc="doc_rep" data-orient="portrait" data-title="سجل تقارير التنفيذ والشواهد المنفّذة ف1 (10 صفحات)" onclick="switchDoc('doc_rep')">التقارير المنفّذة ف1</button>
@@ -3019,7 +3033,7 @@
         <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="cover-logo" />
         <div><span class="cover-kicker">التخطيط المدرسي الاستراتيجي والتشغيلي — التميز المؤسسي</span></div>
         <h1 class="cover-title">الخطة التشغيلية للمدرسة</h1>
-        <p class="cover-sub">وثيقة الأهداف التفصيلية والبرامج التشغيلية ومؤشرات الأداء للعام الدراسي 1448هـ</p>
+        <p class="cover-sub">المقدمة والبيانات الأساسية وتشخيص الواقع والأهداف التفصيلية والبرامج التشغيلية ومؤشرات الأداء</p>
         <div class="cover-divider"></div>
         <div class="cover-school">
           <div class="sn">متوسطة الخليل بن أحمد الفراهيدي</div>
@@ -3028,19 +3042,19 @@
         <div class="cover-stats">
           <div class="stat-pill"><span class="n">4</span><span class="l">أهداف استراتيجية رئيسة</span></div>
           <div class="stat-pill"><span class="n">19</span><span class="l">برنامجاً ومبادرة تشغيلية</span></div>
+          <div class="stat-pill"><span class="n">35</span><span class="l">منسوباً (تعليمي وإداري)</span></div>
           <div class="stat-pill"><span class="n">2</span><span class="l">فصلان دراسيان (1448هـ)</span></div>
-          <div class="stat-pill"><span class="n">100%</span><span class="l">مؤشرات أداء قابلة للقياس</span></div>
         </div>
       </div>
 
       <div class="cover-bottom">
         <div class="cover-box">
-          <div class="r">إعداد ومراجعة</div>
-          <div class="v" style="font-size:12.5px;">فريق التخطيط والتميز المدرسي</div>
+          <div class="r">إعداد الخطة</div>
+          <div class="v" style="font-size:12px;">فريق إعداد الخطة التشغيلية (6 أعضاء)</div>
         </div>
         <div class="cover-box">
-          <div class="r">التوجيه الطلابي</div>
-          <div class="v" style="font-size:11.5px;">أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div>
+          <div class="r">الوكيلان والتوجيه الطلابي</div>
+          <div class="v" style="font-size:11px;">أ. ماجد الزقدي • أ. ثاني العنزي • التوجيه الطلابي</div>
         </div>
         <div class="cover-box hi">
           <div class="r">اعتماد مدير المدرسة</div>
@@ -3050,7 +3064,7 @@
     </div>
   </section></div>
 
-  <!-- صفحة 2: البطاقة التعريفية والرؤية والإطار العام -->
+  <!-- صفحة 2: المقدمة والرؤية والرسالة وأهداف المدرسة -->
   <div class="page-wrapper" data-page-id="doc_op_p_2">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 2</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_2')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
@@ -3071,88 +3085,31 @@
     </div>
     
     <div class="banner">
-      <span class="b-tag">الإطار العام</span>
-      <span class="b-title">البطاقة التعريفية للمدرسة والرؤية والرسالة والأهداف الاستراتيجية للخطة</span>
-      <span class="b-code">1448هـ</span>
+      <span class="b-tag">المقدمة والهوية المؤسسية</span>
+      <span class="b-title">مقدمة الخطة التشغيلية • رؤية المدرسة ورسالتها • أهداف المدرسة</span>
+      <span class="b-code">OP-1448-INTRO</span>
     </div>
 
-    <table class="info-table">
-      <tbody>
-        <tr>
-          <th style="width:15%;">اسم المدرسة</th>
-          <td style="width:35%;" class="c-bold">متوسطة الخليل بن أحمد الفراهيدي</td>
-          <th style="width:15%;">المرحلة والقطاع</th>
-          <td style="width:35%;">المرحلة المتوسطة (بنين) — عيون الجواء</td>
-        </tr>
-        <tr>
-          <th>الإدارة التعليمية</th>
-          <td>الإدارة العامة للتعليم بمنطقة القصيم</td>
-          <th>العام الدراسي</th>
-          <td>1448هـ (الفصل الدراسي الأول والفصل الدراسي الثاني)</td>
-        </tr>
-        <tr>
-          <th>مدير المدرسة</th>
-          <td class="c-green">أ. خالد فضي الرشيدي</td>
-          <th>التوجيه الطلابي</th>
-          <td>أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="box">
+      <div class="box-h">مقدمة الخطة التشغيلية</div>
+      <div class="box-b"><p style='margin:0 0 5px 0;text-align:justify;'>إن المتتبع لسياسة التعليم في المملكة وما تم طرحه من مشاريع وبرامج وزارية وأدلة تنظيمية وإجرائية ليجد تغيراً كبيراً في الكثير من المفاهيم التعليمية، وسعياً حثيثاً للأخذ بأحدث ما توصل إليه التعليم في الطريقة والأداء من أجل مخرجات أفضل؛ لذا حرصت وزارة التعليم على تطوير وتحسين أداء المنظومة التعليمية بكافة مكوناتها وعناصرها من خلال مجموعة من الخطوات الإجرائية الفاعلة بتخطيط علمي مدروس للوصول إلى تحقيق هذا التطلع.</p><p style='margin:0 0 5px 0;text-align:justify;'>وحيث إن المحور الأساسي لعملية التعليم هو الطالب، لذا يبرز دور التخطيط في تحقيق هذا الهدف وتوجيه جميع الجهود من أجل ذلك، وأصبح الجميع شركاء في تحقيق أهداف سياسة التعليم في المملكة من خلال استراتيجيات بناءة وخطط مرسومة وفق القدرات والكفايات والإمكانيات المتاحة لاستشراف المستقبل وقراءة المتغيرات.</p></div>
+    </div>
 
     <div class="row-flex" style="margin-bottom:7px;">
-      <div class="box col-1">
+      <div class="box col-2">
         <div class="box-h">رؤية المدرسة</div>
-        <div class="box-b">تعليم متميز يبني جيلاً واعياً معتزاً بقيمه وهويته الوطنية، متقناً لمهارات المستقبل، ومنافساً في نواتج التعلم.</div>
+        <div class="box-b c-bold" style="font-size:10.6px;color:#0B5D4B;">إيجاد بيئة فاعلة ومحفزة على التعلم من أجل إعداد جيل مبدع وقادر على التعلم الذاتي مدى الحياة، ومتميز أخلاقياً وعلمياً، نافعاً لوطنه ومتفاعلاً مع مجتمعه.</div>
       </div>
       <div class="box col-1">
         <div class="box-h">رسالة المدرسة</div>
-        <div class="box-b">توفير بيئة تعليمية جاذبة وآمنة تدعم التميز الأكاديمي والابتكار التقني والشراكة المجتمعية الفاعلة وفق مستهدفات وزارة التعليم ورؤية السعودية 2030.</div>
-      </div>
-      <div class="box col-1">
-        <div class="box-h">القيم المؤسسية</div>
-        <div class="box-b">المواطنة والانتماء • الإتقان والجودة • المسؤولية والانضباط • الشراكة والشفافية • رعاية الفروق الفردية.</div>
+        <div class="box-b c-bold" style="font-size:10.6px;color:#144552;">إعداد الطالب للمشاركة في بناء مجتمعه بفكرٍ واعٍ وسلوكٍ إيجابي.</div>
       </div>
     </div>
 
     <div class="box" style="flex:1;">
-      <div class="box-h">الأهداف الاستراتيجية الأربعة للخطة التشغيلية وربطها بالملفات المساندة</div>
+      <div class="box-h">أهداف المدرسة العامة والتشغيلية</div>
       <div class="box-b">
-        <table class="grid-table" style="margin-bottom:0;">
-          <thead>
-            <tr>
-              <th style="width:6%;">الرقم</th>
-              <th style="width:24%;">الهدف الاستراتيجي</th>
-              <th style="width:42%;">نطاق البرامج والمبادرات التشغيلية</th>
-              <th style="width:28%;">أبرز مؤشرات النجاح المستهدفة</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="c-center c-bold">1</td>
-              <td class="c-green">تعزيز القيم والهوية الوطنية</td>
-              <td>الاحتفاء بالمناسبات الوطنية (اليوم الوطني 96، البيعة، التأسيس، يوم العلم، السعودية الخضراء)، الإذاعة، الحائط الإلكتروني، والرحلة التراثية لقرية عيون الجواء.</td>
-              <td>تفاعل 90% من الطلبة مع المناسبات والأنشطة الوطنية.</td>
-            </tr>
-            <tr>
-              <td class="c-center c-bold">2</td>
-              <td class="c-green">ضمان وصول التعليم للجميع</td>
-              <td>رعاية المتفوقين، البرامج العلاجية لضعاف التحصيل، برنامج الإلقاء المميز ويوم اللغة العربية، جدول الضرب، التجارب العلمية، تهيئة اختبارات نافس، ويوم المعلم.</td>
-              <td>+30% متفوقين، +30% إتقان القراءة، +40% جدول الضرب، +10% نافس.</td>
-            </tr>
-            <tr>
-              <td class="c-center c-bold">3</td>
-              <td class="c-green">الاستثمار في الطلاب والمدارس الأولى بالرعاية</td>
-              <td>حصر ومتابعة الحالات الصحية والمرضية بالتعاون مع الوحدة الصحية، وتقديم الدعم المادي والعيني والإفطار المجاني والحقيبة للطلاب المحتاجين.</td>
-              <td>تغطية وحصر 100% من الحالات الصحية والمحتاجين وتكيفهم المدرسي.</td>
-            </tr>
-            <tr>
-              <td class="c-center c-bold">4</td>
-              <td class="c-green">تحسين تجربة المستفيدين</td>
-              <td>مبادرة «صوتك مسموع» للطلاب، «شريك النجاح» لأولياء الأمور، «يوم المعلم» و«بيئة داعمة للمعلم عبر الدعم الموحد»، وتطوير جودة الخدمات.</td>
-              <td>+30% رضا المستفيدين، 60% مشاركة أولياء الأمور، 80% فأكثر رضا المعلمين.</td>
-            </tr>
-          </tbody>
-        </table>
+        <ul class="two-col-ul"><li>تعزيز القيم والهوية الوطنية.</li><li>ضمان وصول التعليم للجميع.</li><li>الاستثمار في الطلاب والمدارس الأولى بالرعاية.</li><li>تحسين تجربة المستفيدين وجودة الخدمات المدرسية.</li><li>توضيح الأهداف العامة لسياسة التعليم في المملكة العربية السعودية.</li><li>تطوير الطرق والأساليب التعليمية لمعرفة خصائص نمو المتعلمين ومتابعتها.</li><li>الارتقاء بمستوى المعلمين مهنياً.</li><li>تحسين أداء المدرسة وتعزيز شراكتها مع المجتمع.</li><li>تنظيم السجلات المدرسية وتوظيفها، وتطوير بيئة مدرسية آمنة وابتكارية.</li></ul>
       </div>
     </div>
 
@@ -3160,13 +3117,860 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (2) — الإطار العام للخطة</span>
+      <span>صفحة (2) — المقدمة والرؤية والرسالة وأهداف المدرسة</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 3: الهدف الأول -->
+  <!-- صفحة 3: أهداف المرحلة المتوسطة ومكونات ومتطلبات الخطة -->
   <div class="page-wrapper" data-page-id="doc_op_p_3">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 3</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_3')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">المرجعية التربوية</span>
+      <span class="b-title">أهداف المرحلة المتوسطة • مكونات الخطة التشغيلية • متطلبات بناء الخطة</span>
+      <span class="b-code">OP-1448-REF</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">أولاً: أهداف المرحلة المتوسطة في المملكة العربية السعودية</div>
+      <div class="box-b">
+        <ul style="columns:2;column-gap:20px;"><li>المرحلة المتوسطة مرحلة ثقافية عامة، غايتها تربية الناشئ تربية إسلامية شاملة لعقيدته وعقله وجسمه وخلقه، يُراعى فيها نموّه وخصائص التطور الذي يمرّ به، وهي تشارك غيرها في تحقيق الأهداف العامة من التعليم.</li><li>تمكين العقيدة الإسلامية في نفس الطالب وجعلها ضابطة لسلوكه وتصرفاته، وتنمية محبة الله وتقواه وخشيته في قلبه.</li><li>تزويده بالخبرات والمعارف الملائمة لسنّه، حتى يلمّ بالأصول العامة والمبادئ الأساسية للثقافة والعلوم.</li><li>تشويقه إلى البحث عن المعرفة، وتعويده التأمل والتتبع العلمي.</li><li>تنمية القدرات العقلية والمهارات المختلفة لدى الطالب، وتعهدها بالتوجيه والتهذيب.</li><li>تربيته على الحياة الاجتماعية الإسلامية التي يسودها الإخاء والتعاون، وتقدير التبعة، وتحمل المسؤولية.</li><li>تدريبه على خدمة مجتمعه ووطنه وولاة أمره.</li><li>تعويده الانتفاع بوقته في القراءة المفيدة، واستثمار فراغه في الأعمال النافعة.</li><li>إعداده لما يلي هذه المرحلة من مراحل الحياة.</li></ul>
+      </div>
+    </div>
+
+    <div class="row-flex" style="flex:1;">
+      <div class="box col-1">
+        <div class="box-h">ثانياً: مكونات الخطة التشغيلية للمدرسة (10 عناصر)</div>
+        <div class="box-b">
+          <div class="comp-wrap"><span class='comp-pill'>1. التخصص (مسمى وظيفة صاحب الخطة الزمنية)</span><span class='comp-pill'>2. البرامج والأنشطة</span><span class='comp-pill'>3. التوقيت الزمني</span><span class='comp-pill'>4. المنفذون</span><span class='comp-pill'>5. أسلوب التنفيذ</span><span class='comp-pill'>6. المتطلبات</span><span class='comp-pill'>7. الدعم الخارجي</span><span class='comp-pill'>8. مؤشر التنفيذ والأداء</span><span class='comp-pill'>9. مكان التنفيذ</span><span class='comp-pill'>10. المستفيدون</span></div>
+        </div>
+      </div>
+      <div class="box col-1">
+        <div class="box-h">ثالثاً: متطلبات بناء الخطة التشغيلية</div>
+        <div class="box-b">
+          <ul><li>نشر ثقافة التخطيط بين منسوبي المدرسة بمشاركة لجنة التميز والجودة.</li><li>تشكيل فريق يتكون من (3 – 5) أعضاء من لجنة التميز والجودة بالمدرسة.</li><li>بناء قدرات فريق التخطيط بلجنة التميز والجودة بالمدرسة بشكل خاص، ومنسوبي المدرسة عموماً.</li><li>جمع كافة البيانات والمعلومات المتاحة التي تسهم في بناء الخطة بشكل فاعل.</li></ul>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (3) — أهداف المرحلة المتوسطة ومكونات ومتطلبات الخطة</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 4: المبنى المدرسي والإحصاءات وقاعدة البيانات النوعية -->
+  <div class="page-wrapper" data-page-id="doc_op_p_4">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 4</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_4')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">الإحصاءات والبيانات الأساسية</span>
+      <span class="b-title">المبنى المدرسي • إحصائية الكادر والتخصصات (1448هـ) • البيانات الرقمية والنوعية</span>
+      <span class="b-code">OP-1448-STATS</span>
+    </div>
+
+    <table class="info-table" style="margin-bottom:6px;">
+      <tbody>
+        <tr>
+          <th style="width:12%;">حالة المبنى</th><td style="width:13%;" class="c-bold">حكومي</td>
+          <th style="width:12%;">نوع المبنى</th><td style="width:13%;" class="c-bold">مسلّح</td>
+          <th style="width:12%;">مساحة البناء</th><td style="width:13%;" class="c-bold">10,000 م²</td>
+          <th style="width:12%;">مساحة الفناء</th><td style="width:13%;" class="c-bold">4,000 م²</td>
+        </tr>
+        <tr>
+          <th>إجمالي الغرف</th><td class="c-center c-bold">20</td>
+          <th>الفصول الدراسية</th><td class="c-center c-bold">9</td>
+          <th>غرف الإدارة</th><td class="c-center c-bold">3</td>
+          <th>غرف المعلمين</th><td class="c-center c-bold">1</td>
+        </tr>
+        <tr>
+          <th>المختبرات</th><td class="c-center c-bold">1</td>
+          <th>المعامل</th><td class="c-center c-bold">1</td>
+          <th>دورات المياه</th><td class="c-center c-bold">8</td>
+          <th>المستودعات</th><td class="c-center c-bold">1</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table stat-mini" style="margin-bottom:6px;">
+      <thead>
+        <tr>
+          <th colspan="12">إحصائية الهيئة الإدارية والفنية والتعليمية بالمدرسة للعام الدراسي 1448هـ</th>
+        </tr>
+        <tr>
+          <th>وكيل مدرسة</th><th>التوجيه الطلابي</th><th>رائد نشاط</th><th>معلمون (سعودي)</th><th>معلمون (غير)</th><th>مجموع المعلمين</th>
+          <th>مصادر التعلم</th><th>محضر مختبر</th><th>كاتب</th><th>مراقب</th><th>عامل</th><th>حارس أمن</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-bold">2</td><td class="c-bold">2</td><td class="c-bold">1</td><td class="c-bold">26</td><td>—</td><td class="c-green">26</td>
+          <td class="c-bold">1</td><td class="c-bold">1</td><td class="c-bold">3</td><td>لا يوجد</td><td class="c-bold">2</td><td class="c-bold">1</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table stat-mini" style="margin-bottom:6px;">
+      <thead>
+        <tr>
+          <th colspan="11">توزيع المعلمين حسب التخصص الدراسي</th>
+        </tr>
+        <tr>
+          <th>التخصص</th><th>تربية إسلامية</th><th>عربي</th><th>اجتماعيات</th><th>رياضيات</th><th>علوم / فيزياء</th><th>إنجليزي</th><th>حاسب</th><th>بدنية</th><th>فنية</th><th>تربية فكرية</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-green">العدد (26)</td><td>3</td><td>4</td><td>2</td><td>3</td><td>4</td><td>2</td><td>1</td><td>1</td><td>1</td><td>5</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="row-flex" style="flex:1;">
+      <div class="box col-1">
+        <div class="box-h">بيانات رقمية وتقنية إضافية</div>
+        <div class="box-b" style="padding:5px;">
+          <table class="grid-table stat-mini" style="margin:0;">
+            <thead>
+              <tr><th>النوع</th><th>الكمبيوترات</th><th>البروجكترات</th><th>السبورات الذكية</th><th>أخرى</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="c-green">العدد</td><td class="c-bold">10</td><td class="c-bold">2</td><td>......</td><td>......</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="box col-2">
+        <div class="box-h">قاعدة البيانات النوعية للمدرسة</div>
+        <div class="box-b" style="padding:5px;">
+          <table class="grid-table stat-mini" style="margin:0;">
+            <thead>
+              <tr><th style="width:7%;">م</th><th style="width:45%;">اسم العنصر</th><th style="width:28%;">مقياس التصنيف</th><th style="width:20%;">النسبة / المعدل</th></tr>
+            </thead>
+            <tbody><tr><td class='c-center c-bold'>1</td><td class='c-bold'>تصنيف المعلمين الفاعلين</td><td class='c-center'>ممتاز / متوسط / ضعيف</td><td class='c-center'>......................</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-bold'>تصنيف القاعات والفصول الدراسية</td><td class='c-center'>متميز / متوسط / أقل أداء</td><td class='c-center'>......................</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-bold'>تصنيف المعلمين (عام)</td><td class='c-center'>متميز / متوسط / أقل أداء</td><td class='c-center'>......................</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-bold'>تصنيف الإداريين</td><td class='c-center'>متميز / متوسط / أقل أداء</td><td class='c-center'>......................</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-bold'>تصنيف المدرسة في مدى تطبيق الاستراتيجيات</td><td class='c-center'>ممتاز / متوسط / ضعيف</td><td class='c-center'>......................</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (4) — بيانات المبنى والإحصاءات وقاعدة البيانات النوعية</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 5: بيانات العاملين (الجزء 1: 1-18) -->
+  <div class="page-wrapper" data-page-id="doc_op_p_5">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 5</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_5')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">بيانات المنسوبين (1/2)</span>
+      <span class="b-title">بيانات العاملين في المدرسة (معلمين وإداريين) — الجزء الأول (1 – 18)</span>
+      <span class="b-code">OP-1448-STF1</span>
+    </div>
+    
+    <table class="grid-table staff-tbl">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:33%;">الاســـــــــــــــــــــم</th>
+          <th style="width:13%;">المؤهل</th>
+          <th style="width:18%;">العمل الحالي</th>
+          <th style="width:13%;">التخصص</th>
+          <th style="width:9%;">نصاب الحصص</th>
+          <th style="width:9%;">الملاك</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">خالد بن فضي حميد الرشيدي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">مدير المدرسة</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">2</td>
+          <td class="c-bold">ماجد بن محمد ناصر الزقدي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">وكيل المدرسة</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">3</td>
+          <td class="c-bold">إبراهيم بن سليمان بن عبدالعزيز الوطبان</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">التوجيه الطلابي</td>
+          <td class="c-center">تاريخ</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">4</td>
+          <td class="c-bold">فهد عثمان محمد السنتلي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">التوجيه الطلابي</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">5</td>
+          <td class="c-bold">تركي محمد عبدالله المطلق</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">إنجليزي</td>
+          <td class="c-center">16</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">6</td>
+          <td class="c-bold">عواض عايض صنهات الرشيدي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">إنجليزي</td>
+          <td class="c-center">20</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">7</td>
+          <td class="c-bold">فؤاد عبدالله محمد العساف</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">بدنية</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">8</td>
+          <td class="c-bold">عبدالله بن بشير بن شريدة الرشيدي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تاريخ</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">9</td>
+          <td class="c-bold">عبدالرحمن محمد غازي الفريح</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">جغرافيا</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">10</td>
+          <td class="c-bold">عبدالله عبدالعزيز بشير العنزي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">حاسب</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">11</td>
+          <td class="c-bold">عبدالعزيز عبدالله إبراهيم المطرودي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">دين</td>
+          <td class="c-center">15</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">12</td>
+          <td class="c-bold">عثمان عبدالرحمن عبدالله اليوسف</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">دين</td>
+          <td class="c-center">15</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">13</td>
+          <td class="c-bold">فهد عبدالرحمن عبدالله البطي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">دين</td>
+          <td class="c-center">15</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">14</td>
+          <td class="c-bold">عبدالعزيز عبدالكريم محمد الذييب</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">رياضيات</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">15</td>
+          <td class="c-bold">محمد علي صالح الذييب</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">رياضيات</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">16</td>
+          <td class="c-bold">معيبد ضيف الله معيبد المظيبري</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">رياضيات</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">17</td>
+          <td class="c-bold">أيمن عبدالرحمن عبدالعزيز العمرو</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">18</td>
+          <td class="c-bold">ثاني بن فلاح بن ثاني العنزي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">وكيل شؤون الطلاب / معلم</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">6</td>
+          <td class="c-center"></td>
+        </tr>
+        </tbody>
+    </table>
+    
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (5) — بيانات العاملين في المدرسة (1 – 18)</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 6: بيانات العاملين (الجزء 2: 19-36) -->
+  <div class="page-wrapper" data-page-id="doc_op_p_6">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 6</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_6')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">بيانات المنسوبين (2/2)</span>
+      <span class="b-title">بيانات العاملين في المدرسة (معلمين وإداريين) — الجزء الثاني (19 – 36)</span>
+      <span class="b-code">OP-1448-STF2</span>
+    </div>
+    
+    <table class="grid-table staff-tbl">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:33%;">الاســـــــــــــــــــــم</th>
+          <th style="width:13%;">المؤهل</th>
+          <th style="width:18%;">العمل الحالي</th>
+          <th style="width:13%;">التخصص</th>
+          <th style="width:9%;">نصاب الحصص</th>
+          <th style="width:9%;">الملاك</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-center c-bold">19</td>
+          <td class="c-bold">محمد عبدالرحمن محمد الربيعان</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">15</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">20</td>
+          <td class="c-bold">وليد محمد عبدالعزيز السعدون</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">عربي</td>
+          <td class="c-center">15</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">21</td>
+          <td class="c-bold">عبدالله إبراهيم عبدالعزيز المنيع</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">فنية</td>
+          <td class="c-center">18</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">22</td>
+          <td class="c-bold">صالح علي صالح الذييب</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">فيزياء</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">23</td>
+          <td class="c-bold">عبدالله عبدالعزيز علي الجربوع</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">فيزياء</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">24</td>
+          <td class="c-bold">منصور لافي سعد العنزي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">فيزياء</td>
+          <td class="c-center">9</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">25</td>
+          <td class="c-bold">سليمان إبراهيم عبدالعزيز الجربوع</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">26</td>
+          <td class="c-bold">عبدالله بن عبدالرحمن بن عبدالله الحبيب</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">27</td>
+          <td class="c-bold">علي بن عبدالرحمن بن علي الحميداني</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">28</td>
+          <td class="c-bold">محمد عبدالله محمد العقيل</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">29</td>
+          <td class="c-bold">محمد علي محمد الصعب</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">12</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">30</td>
+          <td class="c-bold">إبراهيم صالح عبدالله الجربوع</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">معلم</td>
+          <td class="c-center">تربية فكرية</td>
+          <td class="c-center">16</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">31</td>
+          <td class="c-bold">عايد لافي ساير الرشيدي</td>
+          <td class="c-center">بكالوريوس</td>
+          <td class="c-center c-green">محضر مختبر</td>
+          <td class="c-center">محضر مختبر</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">32</td>
+          <td class="c-bold">عبدالرحمن فريح غازي الفريح</td>
+          <td class="c-center">ثانوية تجارية</td>
+          <td class="c-center c-green">كاتب</td>
+          <td class="c-center">—</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">33</td>
+          <td class="c-bold">عبدالله عبدالكريم محمد الرشيد</td>
+          <td class="c-center">ثانوي</td>
+          <td class="c-center c-green">كاتب</td>
+          <td class="c-center">—</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">34</td>
+          <td class="c-bold">حمد مرعي العنزي</td>
+          <td class="c-center">ثانوي</td>
+          <td class="c-center c-green">كاتب</td>
+          <td class="c-center">—</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">35</td>
+          <td class="c-bold">عوض عايض الرشيدي</td>
+          <td class="c-center">ثانوي</td>
+          <td class="c-center c-green">حارس أمن</td>
+          <td class="c-center">—</td>
+          <td class="c-center">—</td>
+          <td class="c-center"></td>
+        </tr>
+        
+        <tr>
+          <td class="c-center c-bold">36</td>
+          <td class="c-bold"></td>
+          <td class="c-center"></td>
+          <td class="c-center c-green"></td>
+          <td class="c-center"></td>
+          <td class="c-center"></td>
+          <td class="c-center"></td>
+        </tr>
+        </tbody>
+    </table>
+    
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (6) — بيانات العاملين في المدرسة (19 – 36)</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 7: فريق إعداد الخطة + فريق متابعة الخطة -->
+  <div class="page-wrapper" data-page-id="doc_op_p_7">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 7</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_7')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">فرق العمل المدرسية</span>
+      <span class="b-title">فريق إعداد الخطة التشغيلية وفريق متابعة تنفيذ الخطة (1448هـ)</span>
+      <span class="b-code">OP-1448-TEAM</span>
+    </div>
+
+    <div class="row-flex" style="margin-bottom:8px;">
+      <div class="box col-1">
+        <div class="box-h">أولاً: فريق إعداد الخطة التشغيلية</div>
+        <div class="box-b" style="padding:6px;">
+          <table class="grid-table" style="margin:0;">
+            <thead>
+              <tr><th style="width:8%;">م</th><th style="width:42%;">الاسم</th><th style="width:26%;">العمل</th><th style="width:24%;">المهمة باللجنة</th></tr>
+            </thead>
+            <tbody><tr><td class='c-center c-bold'>1</td><td class='c-bold'>خالد بن فضي الرشيدي</td><td class='c-center'>مدير المدرسة</td><td class='c-center c-green'>رئيس الفريق</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-bold'>ماجد بن محمد الزقدي</td><td class='c-center'>وكيل المدرسة</td><td class='c-center c-green'>نائب الرئيس</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-bold'>إبراهيم بن سليمان الوطبان</td><td class='c-center'>التوجيه الطلابي</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-bold'>عبدالعزيز بن عبدالكريم الذييب</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-bold'>عبدالله بن عبدالعزيز العنزي</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>6</td><td class='c-bold'>سليمان بن إبراهيم الجربوع</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="box col-1">
+        <div class="box-h">ثانياً: فريق متابعة تنفيذ الخطة التشغيلية</div>
+        <div class="box-b" style="padding:6px;">
+          <table class="grid-table" style="margin:0;">
+            <thead>
+              <tr><th style="width:8%;">م</th><th style="width:42%;">الاسم</th><th style="width:26%;">العمل</th><th style="width:24%;">المهمة باللجنة</th></tr>
+            </thead>
+            <tbody><tr><td class='c-center c-bold'>1</td><td class='c-bold'>ثاني بن فلاح العنزي</td><td class='c-center'>وكيل شؤون الطلاب</td><td class='c-center c-green'>رئيس فريق المتابعة</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-bold'>إبراهيم بن سليمان الوطبان</td><td class='c-center'>التوجيه الطلابي</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-bold'>........................................</td><td class='c-center'>رائد النشاط</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-bold'>عبدالله بن بشير الرشيدي</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-bold'>علي بن عبدالرحمن الحميداني</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr><tr><td class='c-center c-bold'>6</td><td class='c-bold'>تركي بن محمد المطلق</td><td class='c-center'>معلم</td><td class='c-center c-green'>عضو</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل المدرسة (نائب رئيس فريق الإعداد)</div><div class="sig-name">أ. ماجد بن محمد الزقدي</div><div class="sig-line">التوقيع: .....................................</div></div>
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب (رئيس فريق المتابعة)</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: .....................................</div></div>
+      <div class="sig-card pr"><div class="sig-role">مدير المدرسة (رئيس الفريق)</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: ................................</div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (7) — فريقا إعداد ومتابعة الخطة التشغيلية</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 8: تشخيص الواقع (SWOT) والاستثمار والمعالجة -->
+  <div class="page-wrapper" data-page-id="doc_op_p_8">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 8</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_8')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">تشخيص الواقع المدرسي</span>
+      <span class="b-title">التحليل الرباعي لواقع المدرسة (SWOT) وخطط الاستثمار والمعالجة</span>
+      <span class="b-code">OP-1448-SWOT</span>
+    </div>
+
+    <table class="grid-table" style="flex:1;">
+      <thead>
+        <tr>
+          <th style="width:12%;">البيئة الداخلية</th>
+          <th style="width:38%;">التشخيص والتفاصيل</th>
+          <th style="width:12%;">البيئة الخارجية</th>
+          <th style="width:38%;">التشخيص والتفاصيل</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="swot-hdr">نقاط القوة</td>
+          <td><ul class='ul-cell'><li>اكتمال الهيئة التعليمية والإدارية بالمدرسة.</li><li>حرص غالبية المعلمين وانتظامهم في العمل وتميّزهم المهني.</li><li>تميّز شريحة من الطلاب دراسياً وسلوكياً ومشاركتهم الإيجابية.</li></ul></td>
+          <td class="swot-hdr">الفرص</td>
+          <td><ul class='ul-cell'><li>موقع المدرسة الاستراتيجي وقربها من الدوائر الحكومية والمنشآت الخدمية الأخرى.</li><li>شدة إقبال الطلاب وأولياء الأمور على الالتحاق بالمدرسة وثقتهم بها.</li></ul></td>
+        </tr>
+        <tr>
+          <td class="swot-hdr">نقاط الضعف</td>
+          <td><ul class='ul-cell'><li>تدني المستوى التحصيلي لقليل من الطلاب.</li><li>حاجة بعض معامل المدرسة إلى استكمال التجهيز.</li><li>وجود كثافة طلابية في بعض الفصول الدراسية.</li><li>نقص بعض التجهيزات والوسائل المدرسية.</li><li>قلة وعي بعض أولياء الأمور بالتعاميم الوزارية والإدارية وفهم المنظومة التعليمية.</li></ul></td>
+          <td class="swot-hdr">التهديدات</td>
+          <td><ul class='ul-cell'><li>تزايد أعداد الطلاب المنقولين والمستجدين خلال العام الدراسي.</li><li>تأثير الإعلام السلبي ومواقع التواصل الاجتماعي على سلوك الطلاب.</li><li>توقف أو تعثر خدمات النقل المدرسي لبعض الطلاب.</li><li>تدني المستوى التعليمي لدى بعض أولياء الأمور وضعف المتابعة المنزلية.</li></ul></td>
+        </tr>
+        <tr>
+          <td class="swot-hdr" style="background:#DFF1EA !important;">الاستثمار<br/><span class="muted">(تعزيز القوة والفرص)</span></td>
+          <td><ul class='ul-cell'><li>إنشاء وتفعيل مجتمعات التعلم المهنية وتبادل الخبرات داخل المدرسة.</li><li>دعوة أصحاب الخبرة لعقد ندوات وورش عمل تعليمية في مصادر التعلم.</li><li>تفعيل الشراكة المجتمعية مع الجهات الحكومية والأهلية القريبة لدعم الأنشطة والطلاب.</li></ul></td>
+          <td class="swot-hdr" style="background:#DFF1EA !important;">المعالجة<br/><span class="muted">(معالجة الضعف والتهديدات)</span></td>
+          <td><ul class='ul-cell'><li>وضع وتنفيذ برامج وقائية وعلاجية لمعالجة سلوك الطلاب وتعزيز الانضباط.</li><li>وضع برامج تحفيزية وإجرائية للحد من غياب الطلاب وتأخرهم الصباحي.</li><li>تدريب المعلمين الأقل أداءً على يد المعلمين ذوي الخبرة عبر التطوير المهني والزيارات التبادلية.</li><li>تطبيق برامج علاجية ودروس تقوية لرفع التحصيل الدراسي («التعليم للجميع بفاعلية»).</li><li>تعزيز التواصل التوعوي مع أولياء الأمور عبر مبادرة «شريك النجاح» ومنصة مدرستي.</li></ul></td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (8) — تشخيص الواقع المدرسي (SWOT) والاستثمار والمعالجة</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 9: الإطار العام للأهداف الاستراتيجية الأربعة -->
+  <div class="page-wrapper" data-page-id="doc_op_p_9">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 9</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_9')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> الخطة التشغيلية للمدرسة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">الإطار التنفيذي</span>
+      <span class="b-title">ملخص الأهداف الاستراتيجية الأربعة للخطة التشغيلية ومؤشرات النجاح المستهدفة</span>
+      <span class="b-code">OP-1448-OVW</span>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">الرقم</th>
+          <th style="width:24%;">الهدف الاستراتيجي</th>
+          <th style="width:42%;">نطاق البرامج والمبادرات التشغيلية</th>
+          <th style="width:28%;">أبرز مؤشرات النجاح المستهدفة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-center c-bold">1</td>
+          <td class="c-green">تعزيز القيم والهوية الوطنية</td>
+          <td>الاحتفاء بالمناسبات الوطنية (اليوم الوطني 96، البيعة، التأسيس، يوم العلم، السعودية الخضراء)، الإذاعة، الحائط الإلكتروني، والرحلة التراثية لقرية عيون الجواء.</td>
+          <td>تفاعل 90% من الطلبة مع المناسبات والأنشطة الوطنية.</td>
+        </tr>
+        <tr>
+          <td class="c-center c-bold">2</td>
+          <td class="c-green">ضمان وصول التعليم للجميع</td>
+          <td>رعاية المتفوقين، البرامج العلاجية لضعاف التحصيل، برنامج الإلقاء المميز ويوم اللغة العربية، جدول الضرب، التجارب العلمية، تهيئة اختبارات نافس، ويوم المعلم.</td>
+          <td>+30% متفوقين، +30% إتقان القراءة، +40% جدول الضرب، +10% نافس.</td>
+        </tr>
+        <tr>
+          <td class="c-center c-bold">3</td>
+          <td class="c-green">الاستثمار في الطلاب والمدارس الأولى بالرعاية</td>
+          <td>حصر ومتابعة الحالات الصحية والمرضية بالتعاون مع الوحدة الصحية، وتقديم الدعم المادي والعيني والإفطار المجاني والحقيبة للطلاب المحتاجين.</td>
+          <td>تغطية وحصر 100% من الحالات الصحية والمحتاجين وتكيفهم المدرسي.</td>
+        </tr>
+        <tr>
+          <td class="c-center c-bold">4</td>
+          <td class="c-green">تحسين تجربة المستفيدين</td>
+          <td>مبادرة «صوتك مسموع» للطلاب، «شريك النجاح» لأولياء الأمور، «يوم المعلم» و«بيئة داعمة للمعلم عبر الدعم الموحد»، وتطوير جودة الخدمات.</td>
+          <td>+30% رضا المستفيدين، 60% مشاركة أولياء الأمور، 80% فأكثر رضا المعلمين.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">تكامل الخطة مع الملفات المساندة</div>
+      <div class="box-b">
+        ترتبط هذه الخطة مباشرةً بـ <strong>ملف متابعة تنفيذ الخطة التشغيلية</strong> (لقياس نسب الإنجاز ومهام مدير المدرسة)، وبـ <strong>ملف الشواهد والنماذج (12 نموذجاً)</strong>، و<strong>حقيبة المسابقات والبطاقات الطلابية</strong>، و<strong>ملف التطوير المهني للمعلمين</strong> لتحقيق التكامل الشامل للعام الدراسي 1448هـ.
+      </div>
+    </div>
+
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
+      <span>صفحة (9) — ملخص الأهداف الاستراتيجية الأربعة</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 10: الهدف الأول -->
+  <div class="page-wrapper" data-page-id="doc_op_p_10">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 10</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_10')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3231,13 +4035,13 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (3) — الهدف الأول: تعزيز القيم والهوية الوطنية</span>
+      <span>صفحة (10) — الهدف الأول: تعزيز القيم والهوية الوطنية</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 4: الهدف الثاني (الجزء الأول) -->
-  <div class="page-wrapper" data-page-id="doc_op_p_4">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 4</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_4')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+  <!-- صفحة 11: الهدف الثاني (الجزء الأول) -->
+  <div class="page-wrapper" data-page-id="doc_op_p_11">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 11</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_11')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3306,20 +4110,20 @@
     <div class="box">
       <div class="box-h">ضوابط المتابعة والتوثيق لبرامج التفوق والدعم التحصيلي</div>
       <div class="box-b">
-        يُعتمد سجل حصر المتفوقين ولوحة الشرف في بداية كل فصل بإشراف <strong>التوجيه الطلابي</strong> (أ. فهد عثمان السنتلي / أ. إبراهيم سليمان الوطبان)، كما تُنفّذ الخطط العلاجية ودروس التقوية في <strong>مصادر التعلم</strong> والفصول الدراسية وتُوثّق في <strong>ملف الشواهد والنماذج (النموذجان 3 و 4)</strong>.
+        يُعتمد سجل حصر المتفوقين ولوحة الشرف في بداية كل فصل بإشراف <strong>التوجيه الطلابي</strong> (أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان)، كما تُنفّذ الخطط العلاجية ودروس التقوية في <strong>مصادر التعلم</strong> والفصول الدراسية وتُوثّق في <strong>ملف الشواهد والنماذج (النموذجان 3 و 4)</strong>.
       </div>
     </div>
     
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (4) — الهدف الثاني: ضمان وصول التعليم للجميع (1/2)</span>
+      <span>صفحة (11) — الهدف الثاني: ضمان وصول التعليم للجميع (1/2)</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 5: الهدف الثاني (الجزء الثاني) -->
-  <div class="page-wrapper" data-page-id="doc_op_p_5">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 5</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_5')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+  <!-- صفحة 12: الهدف الثاني (الجزء الثاني) -->
+  <div class="page-wrapper" data-page-id="doc_op_p_12">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 12</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_12')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3411,13 +4215,13 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (5) — الهدف الثاني: ضمان وصول التعليم للجميع (2/2)</span>
+      <span>صفحة (12) — الهدف الثاني: ضمان وصول التعليم للجميع (2/2)</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 6: الهدف الثالث -->
-  <div class="page-wrapper" data-page-id="doc_op_p_6">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 6</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_6')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+  <!-- صفحة 13: الهدف الثالث -->
+  <div class="page-wrapper" data-page-id="doc_op_p_13">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 13</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_13')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3493,13 +4297,13 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (6) — الهدف الثالث: الاستثمار في الطلاب الأولى بالرعاية</span>
+      <span>صفحة (13) — الهدف الثالث: الاستثمار في الطلاب الأولى بالرعاية</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 7: الهدف الرابع -->
-  <div class="page-wrapper" data-page-id="doc_op_p_7">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 7</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_7')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+  <!-- صفحة 14: الهدف الرابع -->
+  <div class="page-wrapper" data-page-id="doc_op_p_14">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 14</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_14')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3586,13 +4390,13 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (7) — الهدف الرابع: تحسين تجربة المستفيدين</span>
+      <span>صفحة (14) — الهدف الرابع: تحسين تجربة المستفيدين</span>
     </div>
     
   </section></div>
 
-  <!-- صفحة 8: المصفوفة الزمنية والاعتماد -->
-  <div class="page-wrapper" data-page-id="doc_op_p_8">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 8</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_8')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+  <!-- صفحة 15: المصفوفة الزمنية والاعتماد -->
+  <div class="page-wrapper" data-page-id="doc_op_p_15">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 15</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_op_p_15')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
     
     <div class="doc-header">
       <div class="hdr-right">
@@ -3628,99 +4432,18 @@
           <th style="width:14%;">جهة التنفيذ</th>
         </tr>
       </thead>
-      <tbody>
-        <tr>
-          <td class="c-center c-bold">1</td>
-          <td class="c-green">الهدف الأول: القيم والهوية الوطنية</td>
-          <td class="c-bold">ذكرى البيعة + اليوم الوطني 96 (عزّنا بطبعنا)</td>
-          <td class="c-center">الأسبوع 5</td>
-          <td class="c-center">—</td>
-          <td class="c-center">رائد النشاط والإدارة</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">2</td>
-          <td class="c-green">الهدف الأول: القيم والهوية الوطنية</td>
-          <td class="c-bold">يوم التأسيس + بيعة ولي العهد + يوم العلم + السعودية الخضراء + الرحلة التراثية</td>
-          <td class="c-center">—</td>
-          <td class="c-center">الأسابيع 6–9</td>
-          <td class="c-center">رائد النشاط والإدارة</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">3</td>
-          <td class="c-green">الهدف الثاني: وصول التعليم للجميع</td>
-          <td class="c-bold">حصر وتكريم الطلاب المتفوقين ولوحة الشرف (يوم التميز)</td>
-          <td class="c-center">الأسبوع 3</td>
-          <td class="c-center">الأسبوع 3</td>
-          <td class="c-center">التوجيه الطلابي والوكيل</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">4</td>
-          <td class="c-green">الهدف الثاني: وصول التعليم للجميع</td>
-          <td class="c-bold">برامج علاجية ودروس تقوية للطلاب ذوي التحصيل المتدني</td>
-          <td class="c-center">بعد المنتصف ومستمر</td>
-          <td class="c-center">بعد المنتصف ومستمر</td>
-          <td class="c-center">معلمو المواد ومصادر التعلم</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">5</td>
-          <td class="c-green">الهدف الثاني: وصول التعليم للجميع</td>
-          <td class="c-bold">لغتي (الإلقاء المميز) + يوم اللغة العربية العالمي</td>
-          <td class="c-center">س5 / س17</td>
-          <td class="c-center">س5</td>
-          <td class="c-center">معلمو اللغة العربية</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">6</td>
-          <td class="c-green">الهدف الثاني: وصول التعليم للجميع</td>
-          <td class="c-bold">الرياضيات (جدول الضرب الإذاعي) + العلوم (مسابقات التجارب)</td>
-          <td class="c-center">س6 / س7</td>
-          <td class="c-center">س6 / س7</td>
-          <td class="c-center">معلمو الرياضيات والعلوم</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">7</td>
-          <td class="c-green">الهدف الثاني: وصول التعليم للجميع</td>
-          <td class="c-bold">تهيئة واختبارات محاكية لاختبارات نافس (ثالث متوسط) + يوم المعلم</td>
-          <td class="c-center">س2 / س7–س12</td>
-          <td class="c-center">س7–س12</td>
-          <td class="c-center">لجنة نافس ومعلمو المواد</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">8</td>
-          <td class="c-green">الهدف الثالث: الطلاب الأولى بالرعاية</td>
-          <td class="c-bold">حصر ومتابعة الحالات الصحية + دعم ورعاية الطلاب المحتاجين</td>
-          <td class="c-center">س4 ومستمر</td>
-          <td class="c-center">س4 ومستمر</td>
-          <td class="c-center">المشرف الصحي والتوجيه الطلابي</td>
-        </tr>
-        
-        <tr>
-          <td class="c-center c-bold">9</td>
-          <td class="c-green">الهدف الرابع: تحسين تجربة المستفيدين</td>
-          <td class="c-bold">صوتك مسموع + شريك النجاح + بيئة داعمة للمعلم (الدعم الموحد)</td>
-          <td class="c-center">س9 ومستمر</td>
-          <td class="c-center">س9 ومستمر</td>
-          <td class="c-center">الهيئة الإدارية ولجنة التميز</td>
-        </tr>
-        </tbody>
+      <tbody><tr><td class='c-center c-bold'>1</td><td class='c-green'>الهدف الأول: القيم والهوية الوطنية</td><td class='c-bold'>ذكرى البيعة + اليوم الوطني 96 (عزّنا بطبعنا)</td><td class='c-center'>الأسبوع 5</td><td class='c-center'>—</td><td class='c-center'>رائد النشاط والإدارة</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-green'>الهدف الأول: القيم والهوية الوطنية</td><td class='c-bold'>يوم التأسيس + بيعة ولي العهد + يوم العلم + السعودية الخضراء + الرحلة التراثية</td><td class='c-center'>—</td><td class='c-center'>الأسابيع 6–9</td><td class='c-center'>رائد النشاط والإدارة</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-green'>الهدف الثاني: وصول التعليم للجميع</td><td class='c-bold'>حصر وتكريم الطلاب المتفوقين ولوحة الشرف (يوم التميز)</td><td class='c-center'>الأسبوع 3</td><td class='c-center'>الأسبوع 3</td><td class='c-center'>التوجيه الطلابي والوكيل</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-green'>الهدف الثاني: وصول التعليم للجميع</td><td class='c-bold'>برامج علاجية ودروس تقوية للطلاب ذوي التحصيل المتدني</td><td class='c-center'>بعد المنتصف ومستمر</td><td class='c-center'>بعد المنتصف ومستمر</td><td class='c-center'>معلمو المواد ومصادر التعلم</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-green'>الهدف الثاني: وصول التعليم للجميع</td><td class='c-bold'>لغتي (الإلقاء المميز) + يوم اللغة العربية العالمي</td><td class='c-center'>س5 / س17</td><td class='c-center'>س5</td><td class='c-center'>معلمو اللغة العربية</td></tr><tr><td class='c-center c-bold'>6</td><td class='c-green'>الهدف الثاني: وصول التعليم للجميع</td><td class='c-bold'>الرياضيات (جدول الضرب الإذاعي) + العلوم (مسابقات التجارب)</td><td class='c-center'>س6 / س7</td><td class='c-center'>س6 / س7</td><td class='c-center'>معلمو الرياضيات والعلوم</td></tr><tr><td class='c-center c-bold'>7</td><td class='c-green'>الهدف الثاني: وصول التعليم للجميع</td><td class='c-bold'>تهيئة واختبارات محاكية لاختبارات نافس (ثالث متوسط) + يوم المعلم</td><td class='c-center'>س2 / س7–س12</td><td class='c-center'>س7–س12</td><td class='c-center'>لجنة نافس ومعلمو المواد</td></tr><tr><td class='c-center c-bold'>8</td><td class='c-green'>الهدف الثالث: الطلاب الأولى بالرعاية</td><td class='c-bold'>حصر ومتابعة الحالات الصحية + دعم ورعاية الطلاب المحتاجين</td><td class='c-center'>س4 ومستمر</td><td class='c-center'>س4 ومستمر</td><td class='c-center'>المشرف الصحي والتوجيه الطلابي</td></tr><tr><td class='c-center c-bold'>9</td><td class='c-green'>الهدف الرابع: تحسين تجربة المستفيدين</td><td class='c-bold'>صوتك مسموع + شريك النجاح + بيئة داعمة للمعلم (الدعم الموحد)</td><td class='c-center'>س9 ومستمر</td><td class='c-center'>س9 ومستمر</td><td class='c-center'>الهيئة الإدارية ولجنة التميز</td></tr></tbody>
     </table>
 
     <div class="sig-row">
       <div class="sig-card">
-        <div class="sig-role">لجنة التخطيط والتميز المدرسي</div>
-        <div class="sig-name">فريق العمل المدرسي</div>
+        <div class="sig-role">وكيل المدرسة (فريق الإعداد)</div>
+        <div class="sig-name">أ. ماجد بن محمد الزقدي</div>
         <div class="sig-line">التوقيع: ...............................................</div>
       </div>
       <div class="sig-card">
-        <div class="sig-role">التوجيه الطلابي</div>
-        <div class="sig-name" style="font-size:10px;">أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div>
+        <div class="sig-role">وكيل شؤون الطلاب (فريق المتابعة)</div>
+        <div class="sig-name">أ. ثاني بن فلاح العنزي</div>
         <div class="sig-line">التوقيع: ...............................................</div>
       </div>
       <div class="sig-card pr">
@@ -3734,7 +4457,7 @@
     <div class="page-footer">
       <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
       <span>الخطة التشغيلية للمدرسة — 1448هـ</span>
-      <span>صفحة (8) — المصفوفة الزمنية والاعتماد النهائي</span>
+      <span>صفحة (15) — المصفوفة الزمنية والاعتماد النهائي</span>
     </div>
     
   </section></div></div>
@@ -9246,8 +9969,8 @@
   <div id="dlModal" class="dl-modal-bg no-print" onclick="if(event.target===this) toggleDownloadsModal()">
     <div class="dl-modal">
       <h2><span>📥 تحميل الملفات الجاهزة (PDF و Word)</span><button type="button" class="dl-close" onclick="toggleDownloadsModal()">×</button></h2>
-      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 12 + الموقع — 3.8 ميجا)</a>
-      <div class="dl-item"><strong>1. الخطة التشغيلية للمدرسة 1448هـ</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/01_operational_plan_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/01_operational_plan_1448.docx" download>Word</a></span></div>
+      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 12 + الموقع)</a>
+      <div class="dl-item"><strong>1. الخطة التشغيلية المتكاملة 1448هـ (15 صفحة)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/01_operational_plan_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/01_operational_plan_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>2. ملف متابعة تنفيذ الخطة وبرمجة المهام</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/02_plan_followup_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/02_plan_followup_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>3. ملف الشواهد والنماذج (12 نموذجاً)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/03_evidence_and_forms_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/03_evidence_and_forms_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>4. حقيبة المسابقات والبطاقات الطلابية</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/04_student_competitions_kit_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/04_student_competitions_kit_1448.docx" download>Word</a></span></div>
@@ -9268,7 +9991,7 @@
     hydrateLogos(document);
 
     // === إدارة قاعدة بيانات IndexedDB للحفظ التلقائي (النصوص + الصور بدقة عالية) ===
-    const DB_NAME = "AlFarahidiStudio1448DB";
+    const DB_NAME = "AlFarahidiStudio1448DB_v2";
     const STORE_NAME = "state";
     let dbPromise = null;
     let activeDocId = "doc_ev";
