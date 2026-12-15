@@ -2207,6 +2207,530 @@
       justify-content: space-between;
       font-size: 8.6px;
       color: #57706D; }
+/* === doc_dis === */
+#doc_dis .page { width: 210mm;
+      height: 297mm;
+      padding: 10mm 12mm 10mm 12mm;
+      position: relative;
+      page-break-after: always;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column; }
+#doc_dis .page:last-child { page-break-after: auto; }
+#doc_dis /* === COVER === */
+    .cover-page { padding: 0;
+      background: linear-gradient(180deg, #F5FAF8 0%, #FFFFFF 48%, #F2F8F6 100%); }
+#doc_dis .cover-frame { margin: 9mm;
+      flex: 1;
+      border: 2.5px solid #0B5D4B;
+      border-radius: 9px;
+      padding: 10mm 14mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #FFFFFF; }
+#doc_dis .cover-frame::before { content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid #C8A656;
+      border-radius: 6px;
+      pointer-events: none; }
+#doc_dis .cover-top { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 10px; }
+#doc_dis .cover-org { line-height: 1.65; }
+#doc_dis .cover-org .k { font-family: "Noto Kufi Arabic", sans-serif; font-size: 13px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .cover-org .m { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; font-weight: 700; color: #144552; }
+#doc_dis .cover-org .d { font-size: 11px; font-weight: 600; color: #2C3F3D; }
+#doc_dis .cover-org .s { font-size: 11px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .cover-badge { text-align: center;
+      background: #EAF4F1;
+      border: 1.5px solid #0B5D4B;
+      border-radius: 8px;
+      padding: 7px 18px; }
+#doc_dis .cover-badge .yr { font-family: "Noto Kufi Arabic", sans-serif; font-size: 15px; font-weight: 800; color: #0B5D4B; }
+#doc_dis .cover-badge .tm { font-size: 10.5px; color: #144552; font-weight: 600; }
+#doc_dis .cover-center { text-align: center; padding: 8px 10px; }
+#doc_dis .cover-logo { width: 180px; height: auto; margin-bottom: 12px; }
+#doc_dis .cover-kicker { display: inline-block;
+      background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 20px;
+      border-radius: 999px;
+      margin-bottom: 10px; }
+#doc_dis .cover-title { font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #0B5D4B;
+      margin: 0 0 6px 0;
+      line-height: 1.35; }
+#doc_dis .cover-sub { font-size: 13.5px;
+      font-weight: 600;
+      color: #144552;
+      margin: 0 0 12px 0; }
+#doc_dis .cover-divider { width: 145px;
+      height: 4px;
+      background: linear-gradient(90deg, #0B5D4B, #C8A656, #0B5D4B);
+      margin: 0 auto 12px auto;
+      border-radius: 2px; }
+#doc_dis .cover-school { background: #F4F9F7;
+      border: 1.5px solid #B6D4CB;
+      border-radius: 9px;
+      padding: 10px 24px;
+      display: inline-block;
+      min-width: 60%;
+      margin-bottom: 12px; }
+#doc_dis .cover-school .sn { font-family: "Noto Kufi Arabic", sans-serif; font-size: 17px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .cover-school .sl { font-size: 11.5px; color: #36504D; font-weight: 600; }
+#doc_dis .cover-stats { display: flex; justify-content: center; gap: 12px; margin-top: 6px; }
+#doc_dis .stat-pill { background: #FFFFFF;
+      border: 1px solid #C8A656;
+      border-radius: 8px;
+      padding: 6px 16px;
+      min-width: 118px;
+      text-align: center; }
+#doc_dis .stat-pill .n { font-family: "Noto Kufi Arabic", sans-serif; font-size: 16px; font-weight: 800; color: #0B5D4B; display: block; }
+#doc_dis .stat-pill .l { font-size: 10px; color: #4A5E5C; font-weight: 600; }
+#doc_dis .cover-bottom { border-top: 1.5px solid #D0E1DC;
+      padding-top: 10px;
+      display: flex;
+      gap: 14px; }
+#doc_dis .cover-box { flex: 1;
+      background: #F9FCFB;
+      border: 1px solid #CBE0D9;
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-align: center; }
+#doc_dis .cover-box.hi { border-color: #0B5D4B; background: #EEF6F3; }
+#doc_dis .cover-box .r { font-size: 10.5px; color: #506A67; font-weight: 600; margin-bottom: 3px; }
+#doc_dis .cover-box .v { font-family: "Noto Kufi Arabic", sans-serif; font-size: 14px; font-weight: 700; color: #0B5D4B; }
+#doc_dis /* === HEADER === */
+    .doc-header { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 6px;
+      margin-bottom: 7px; }
+#doc_dis .hdr-right { width: 39%; line-height: 1.4; }
+#doc_dis .hdr-l1 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .hdr-l2 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.8px; font-weight: 700; color: #144552; }
+#doc_dis .hdr-l3 { font-size: 9.3px; font-weight: 600; color: #314543; }
+#doc_dis .hdr-l4 { font-size: 9.3px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .hdr-center { width: 22%; display: flex; justify-content: center; align-items: center; }
+#doc_dis .hdr-moe-logo { max-height: 40px; max-width: 105px; object-fit: contain; }
+#doc_dis .hdr-left { width: 37%;
+      background: #F4F9F7;
+      border: 1px solid #CDE0DA;
+      border-radius: 6px;
+      padding: 4px 9px;
+      line-height: 1.45; }
+#doc_dis .hdr-meta { font-size: 9.2px; color: #243736; }
+#doc_dis .hdr-meta strong { color: #0B5D4B; }
+#doc_dis /* === BANNER === */
+    .banner { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #144552 0%, #0B5D4B 100%);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-bottom: 7px; }
+#doc_dis .banner.alt { background: linear-gradient(90deg, #0B5D4B 0%, #144552 100%); }
+#doc_dis .b-tag { background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 9.8px;
+      font-weight: 700; }
+#doc_dis .b-title { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px; font-weight: 700; }
+#doc_dis .b-code { font-size: 9.5px; font-weight: 600; color: #F2DFB0; }
+#doc_dis /* === TABLES === */
+    table { width: 100%; border-collapse: collapse; }
+#doc_dis .grid-table { border: 1.2px solid #0B5D4B; margin-bottom: 7px; }
+#doc_dis .grid-table th { background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 5.5px 5px;
+      border: 1px solid #0B5D4B;
+      text-align: center;
+      vertical-align: middle; }
+#doc_dis .grid-table th.sub-th { background: #144552;
+      font-size: 9.2px;
+      padding: 4px 4px;
+      border-color: #2A6370; }
+#doc_dis .grid-table td { border: 1px solid #BDD4CD;
+      padding: 5px 6px;
+      font-size: 9.6px;
+      vertical-align: top;
+      line-height: 1.48; }
+#doc_dis .grid-table tbody tr:nth-child(even) { background: #F7FBFA; }
+#doc_dis .c-center { text-align: center; vertical-align: middle !important; }
+#doc_dis .c-mid { vertical-align: middle !important; }
+#doc_dis .c-bold { font-weight: 700; color: #144552; }
+#doc_dis .c-green { font-weight: 700; color: #0B5D4B; }
+#doc_dis .muted { color: #5A6F6D; font-size: 8.8px; }
+#doc_dis .ul-cell { margin: 0; padding: 0 14px 0 2px; }
+#doc_dis .ul-cell li { margin-bottom: 2px; }
+#doc_dis /* === INFO TABLE & BOXES === */
+    .info-table { border: 1px solid #9CBDB4; margin-bottom: 7px; }
+#doc_dis .info-table th, #doc_dis .info-table td { border: 1px solid #BDD4CD;
+      padding: 5px 8px;
+      font-size: 10px;
+      vertical-align: middle; }
+#doc_dis .info-table th { background: #E9F3F0; color: #0B5D4B; font-weight: 700; text-align: right; }
+#doc_dis .box { border: 1px solid #C4D9D2;
+      border-radius: 6px;
+      margin-bottom: 7px;
+      overflow: hidden;
+      background: #FFFFFF; }
+#doc_dis .box-h { background: #EFF6F4;
+      border-bottom: 1px solid #C4D9D2;
+      color: #0B5D4B;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4.5px 10px; }
+#doc_dis .box-b { padding: 6px 10px; font-size: 10px; line-height: 1.55; }
+#doc_dis .box-b ul { margin: 0; padding: 0 18px 0 4px; }
+#doc_dis .box-b li { margin-bottom: 3px; }
+#doc_dis .row-flex { display: flex; gap: 9px; }
+#doc_dis .col-1 { flex: 1; }
+#doc_dis .col-2 { flex: 2; }
+#doc_dis .kpi-pill { display: inline-block;
+      background: #E4F4EE;
+      color: #0B5D4B;
+      border: 1px solid #8EC4B3;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 9.2px;
+      font-weight: 700; }
+#doc_dis .chk-box { display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.3px solid #0B5D4B;
+      border-radius: 2px;
+      vertical-align: middle;
+      background: #FFFFFF; }
+#doc_dis /* === SIGNATURES & FOOTER === */
+    .sig-row { display: flex; gap: 12px; margin-top: auto; padding-top: 5px; }
+#doc_dis .sig-card { flex: 1;
+      border: 1px solid #BDD4CD;
+      border-radius: 6px;
+      background: #FAFCFB;
+      padding: 6px 10px;
+      text-align: center; }
+#doc_dis .sig-card.pr { border-color: #0B5D4B; background: #F0F7F5; }
+#doc_dis .sig-role { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_dis .sig-name { font-family: "Noto Kufi Arabic", sans-serif; font-size: 11px; font-weight: 700; color: #144552; margin: 2px 0; }
+#doc_dis .sig-line { font-size: 9.5px; color: #3D5452; }
+#doc_dis .page-footer { margin-top: 6px;
+      padding-top: 4px;
+      border-top: 1px solid #C8DDD6;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.6px;
+      color: #57706D; }
+#doc_dis .cert-frame { flex: 1;
+      border: 3px double #0B5D4B;
+      border-radius: 10px;
+      padding: 12mm 14mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, #F8FCFA 0%, #FFFFFF 45%, #F5FAF8 100%);
+      text-align: center; }
+#doc_dis .cert-frame::before { content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1.5px solid #C8A656;
+      border-radius: 7px;
+      pointer-events: none; }
+#doc_dis .cert-title { font-family: "Noto Kufi Arabic", sans-serif; font-size: 26px; font-weight: 800; color: #0B5D4B; margin: 8px 0 4px 0; }
+#doc_dis .cert-sub { font-size: 12.5px; color: #9E7A2F; font-weight: 700; margin-bottom: 10px; }
+#doc_dis .cert-body { font-size: 13px; line-height: 2.05; color: #1D2A29; padding: 0 8px; }
+#doc_dis .ev-slot { flex: 1;
+      border: 1.4px dashed #8BB3A7;
+      border-radius: 7px;
+      background: #F9FCFB;
+      padding: 6px 9px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; }
+#doc_dis .ev-t { font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.4px; font-weight: 700; color: #0B5D4B; border-bottom: 1px solid #D3E4DE; padding-bottom: 3px; }
+#doc_dis .ev-mid { text-align: center; color: #75908B; font-size: 9.2px; margin: auto 0; }
+#doc_dis .badge-secret { background: #FBE9E7; color: #8B261D; border: 1px solid #DF9A92; border-radius: 999px; padding: 1.5px 9px; font-size: 9px; font-weight: 700; }
+/* === doc_vol === */
+#doc_vol .page { width: 210mm;
+      height: 297mm;
+      padding: 10mm 12mm 10mm 12mm;
+      position: relative;
+      page-break-after: always;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column; }
+#doc_vol .page:last-child { page-break-after: auto; }
+#doc_vol /* === COVER === */
+    .cover-page { padding: 0;
+      background: linear-gradient(180deg, #F5FAF8 0%, #FFFFFF 48%, #F2F8F6 100%); }
+#doc_vol .cover-frame { margin: 9mm;
+      flex: 1;
+      border: 2.5px solid #0B5D4B;
+      border-radius: 9px;
+      padding: 10mm 14mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #FFFFFF; }
+#doc_vol .cover-frame::before { content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid #C8A656;
+      border-radius: 6px;
+      pointer-events: none; }
+#doc_vol .cover-top { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 10px; }
+#doc_vol .cover-org { line-height: 1.65; }
+#doc_vol .cover-org .k { font-family: "Noto Kufi Arabic", sans-serif; font-size: 13px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .cover-org .m { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; font-weight: 700; color: #144552; }
+#doc_vol .cover-org .d { font-size: 11px; font-weight: 600; color: #2C3F3D; }
+#doc_vol .cover-org .s { font-size: 11px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .cover-badge { text-align: center;
+      background: #EAF4F1;
+      border: 1.5px solid #0B5D4B;
+      border-radius: 8px;
+      padding: 7px 18px; }
+#doc_vol .cover-badge .yr { font-family: "Noto Kufi Arabic", sans-serif; font-size: 15px; font-weight: 800; color: #0B5D4B; }
+#doc_vol .cover-badge .tm { font-size: 10.5px; color: #144552; font-weight: 600; }
+#doc_vol .cover-center { text-align: center; padding: 8px 10px; }
+#doc_vol .cover-logo { width: 180px; height: auto; margin-bottom: 12px; }
+#doc_vol .cover-kicker { display: inline-block;
+      background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 20px;
+      border-radius: 999px;
+      margin-bottom: 10px; }
+#doc_vol .cover-title { font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #0B5D4B;
+      margin: 0 0 6px 0;
+      line-height: 1.35; }
+#doc_vol .cover-sub { font-size: 13.5px;
+      font-weight: 600;
+      color: #144552;
+      margin: 0 0 12px 0; }
+#doc_vol .cover-divider { width: 145px;
+      height: 4px;
+      background: linear-gradient(90deg, #0B5D4B, #C8A656, #0B5D4B);
+      margin: 0 auto 12px auto;
+      border-radius: 2px; }
+#doc_vol .cover-school { background: #F4F9F7;
+      border: 1.5px solid #B6D4CB;
+      border-radius: 9px;
+      padding: 10px 24px;
+      display: inline-block;
+      min-width: 60%;
+      margin-bottom: 12px; }
+#doc_vol .cover-school .sn { font-family: "Noto Kufi Arabic", sans-serif; font-size: 17px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .cover-school .sl { font-size: 11.5px; color: #36504D; font-weight: 600; }
+#doc_vol .cover-stats { display: flex; justify-content: center; gap: 12px; margin-top: 6px; }
+#doc_vol .stat-pill { background: #FFFFFF;
+      border: 1px solid #C8A656;
+      border-radius: 8px;
+      padding: 6px 16px;
+      min-width: 118px;
+      text-align: center; }
+#doc_vol .stat-pill .n { font-family: "Noto Kufi Arabic", sans-serif; font-size: 16px; font-weight: 800; color: #0B5D4B; display: block; }
+#doc_vol .stat-pill .l { font-size: 10px; color: #4A5E5C; font-weight: 600; }
+#doc_vol .cover-bottom { border-top: 1.5px solid #D0E1DC;
+      padding-top: 10px;
+      display: flex;
+      gap: 14px; }
+#doc_vol .cover-box { flex: 1;
+      background: #F9FCFB;
+      border: 1px solid #CBE0D9;
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-align: center; }
+#doc_vol .cover-box.hi { border-color: #0B5D4B; background: #EEF6F3; }
+#doc_vol .cover-box .r { font-size: 10.5px; color: #506A67; font-weight: 600; margin-bottom: 3px; }
+#doc_vol .cover-box .v { font-family: "Noto Kufi Arabic", sans-serif; font-size: 14px; font-weight: 700; color: #0B5D4B; }
+#doc_vol /* === HEADER === */
+    .doc-header { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 6px;
+      margin-bottom: 7px; }
+#doc_vol .hdr-right { width: 39%; line-height: 1.4; }
+#doc_vol .hdr-l1 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .hdr-l2 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.8px; font-weight: 700; color: #144552; }
+#doc_vol .hdr-l3 { font-size: 9.3px; font-weight: 600; color: #314543; }
+#doc_vol .hdr-l4 { font-size: 9.3px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .hdr-center { width: 22%; display: flex; justify-content: center; align-items: center; }
+#doc_vol .hdr-moe-logo { max-height: 40px; max-width: 105px; object-fit: contain; }
+#doc_vol .hdr-left { width: 37%;
+      background: #F4F9F7;
+      border: 1px solid #CDE0DA;
+      border-radius: 6px;
+      padding: 4px 9px;
+      line-height: 1.45; }
+#doc_vol .hdr-meta { font-size: 9.2px; color: #243736; }
+#doc_vol .hdr-meta strong { color: #0B5D4B; }
+#doc_vol /* === BANNER === */
+    .banner { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #144552 0%, #0B5D4B 100%);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-bottom: 7px; }
+#doc_vol .banner.alt { background: linear-gradient(90deg, #0B5D4B 0%, #144552 100%); }
+#doc_vol .b-tag { background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 9.8px;
+      font-weight: 700; }
+#doc_vol .b-title { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px; font-weight: 700; }
+#doc_vol .b-code { font-size: 9.5px; font-weight: 600; color: #F2DFB0; }
+#doc_vol /* === TABLES === */
+    table { width: 100%; border-collapse: collapse; }
+#doc_vol .grid-table { border: 1.2px solid #0B5D4B; margin-bottom: 7px; }
+#doc_vol .grid-table th { background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 5.5px 5px;
+      border: 1px solid #0B5D4B;
+      text-align: center;
+      vertical-align: middle; }
+#doc_vol .grid-table th.sub-th { background: #144552;
+      font-size: 9.2px;
+      padding: 4px 4px;
+      border-color: #2A6370; }
+#doc_vol .grid-table td { border: 1px solid #BDD4CD;
+      padding: 5px 6px;
+      font-size: 9.6px;
+      vertical-align: top;
+      line-height: 1.48; }
+#doc_vol .grid-table tbody tr:nth-child(even) { background: #F7FBFA; }
+#doc_vol .c-center { text-align: center; vertical-align: middle !important; }
+#doc_vol .c-mid { vertical-align: middle !important; }
+#doc_vol .c-bold { font-weight: 700; color: #144552; }
+#doc_vol .c-green { font-weight: 700; color: #0B5D4B; }
+#doc_vol .muted { color: #5A6F6D; font-size: 8.8px; }
+#doc_vol .ul-cell { margin: 0; padding: 0 14px 0 2px; }
+#doc_vol .ul-cell li { margin-bottom: 2px; }
+#doc_vol /* === INFO TABLE & BOXES === */
+    .info-table { border: 1px solid #9CBDB4; margin-bottom: 7px; }
+#doc_vol .info-table th, #doc_vol .info-table td { border: 1px solid #BDD4CD;
+      padding: 5px 8px;
+      font-size: 10px;
+      vertical-align: middle; }
+#doc_vol .info-table th { background: #E9F3F0; color: #0B5D4B; font-weight: 700; text-align: right; }
+#doc_vol .box { border: 1px solid #C4D9D2;
+      border-radius: 6px;
+      margin-bottom: 7px;
+      overflow: hidden;
+      background: #FFFFFF; }
+#doc_vol .box-h { background: #EFF6F4;
+      border-bottom: 1px solid #C4D9D2;
+      color: #0B5D4B;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4.5px 10px; }
+#doc_vol .box-b { padding: 6px 10px; font-size: 10px; line-height: 1.55; }
+#doc_vol .box-b ul { margin: 0; padding: 0 18px 0 4px; }
+#doc_vol .box-b li { margin-bottom: 3px; }
+#doc_vol .row-flex { display: flex; gap: 9px; }
+#doc_vol .col-1 { flex: 1; }
+#doc_vol .col-2 { flex: 2; }
+#doc_vol .kpi-pill { display: inline-block;
+      background: #E4F4EE;
+      color: #0B5D4B;
+      border: 1px solid #8EC4B3;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 9.2px;
+      font-weight: 700; }
+#doc_vol .chk-box { display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.3px solid #0B5D4B;
+      border-radius: 2px;
+      vertical-align: middle;
+      background: #FFFFFF; }
+#doc_vol /* === SIGNATURES & FOOTER === */
+    .sig-row { display: flex; gap: 12px; margin-top: auto; padding-top: 5px; }
+#doc_vol .sig-card { flex: 1;
+      border: 1px solid #BDD4CD;
+      border-radius: 6px;
+      background: #FAFCFB;
+      padding: 6px 10px;
+      text-align: center; }
+#doc_vol .sig-card.pr { border-color: #0B5D4B; background: #F0F7F5; }
+#doc_vol .sig-role { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_vol .sig-name { font-family: "Noto Kufi Arabic", sans-serif; font-size: 11px; font-weight: 700; color: #144552; margin: 2px 0; }
+#doc_vol .sig-line { font-size: 9.5px; color: #3D5452; }
+#doc_vol .page-footer { margin-top: 6px;
+      padding-top: 4px;
+      border-top: 1px solid #C8DDD6;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.6px;
+      color: #57706D; }
+#doc_vol .cert-frame { flex: 1;
+      border: 3px double #0B5D4B;
+      border-radius: 10px;
+      padding: 11mm 13mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, #F7FCFA 0%, #FFFFFF 48%, #F4F9F7 100%);
+      text-align: center; }
+#doc_vol .cert-frame::before { content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1.5px solid #C8A656;
+      border-radius: 7px;
+      pointer-events: none; }
+#doc_vol .cert-frame.gold-theme { border-color: #9E7A2F;
+      background: linear-gradient(180deg, #FDFBF5 0%, #FFFFFF 48%, #F9F5E8 100%); }
+#doc_vol .cert-frame.gold-theme::before { border-color: #0B5D4B; }
+#doc_vol .cert-title { font-family: "Noto Kufi Arabic", sans-serif; font-size: 26px; font-weight: 800; color: #0B5D4B; margin: 8px 0 4px 0; }
+#doc_vol .cert-sub { font-size: 12.5px; color: #9E7A2F; font-weight: 700; margin-bottom: 10px; }
+#doc_vol .cert-body { font-size: 12.8px; line-height: 2.05; color: #1D2A29; padding: 0 8px; }
+#doc_vol .ev-slot { flex: 1;
+      border: 1.4px dashed #8BB3A7;
+      border-radius: 7px;
+      background: #F9FCFB;
+      padding: 6px 9px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; }
+#doc_vol .ev-t { font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.4px; font-weight: 700; color: #0B5D4B; border-bottom: 1px solid #D3E4DE; padding-bottom: 3px; }
+#doc_vol .ev-mid { text-align: center; color: #75908B; font-size: 9.2px; margin: auto 0; }
 
     /* === وضع الطباعة / حفظ PDF === */
     @media print {
@@ -2299,6 +2823,8 @@
 <button type="button" class="tab-btn " data-doc="doc_rep" data-orient="portrait" data-title="سجل تقارير التنفيذ والشواهد المنفّذة ف1 (10 صفحات)" onclick="switchDoc('doc_rep')">التقارير المنفّذة ف1</button>
 <button type="button" class="tab-btn " data-doc="doc_pd" data-orient="portrait" data-title="ملف التطوير المهني للمعلمين 1448هـ (15 صفحة)" onclick="switchDoc('doc_pd')">التطوير المهني</button>
 <button type="button" class="tab-btn " data-doc="doc_com" data-orient="portrait" data-title="ملف اللجان المدرسية ومحاضر الاجتماعات 1448هـ (18 صفحة)" onclick="switchDoc('doc_com')">اللجان والمحاضر (8)</button>
+<button type="button" class="tab-btn " data-doc="doc_dis" data-orient="portrait" data-title="ملف الانضباط المدرسي وقواعد السلوك والمواظبة 1448هـ (12 صفحة)" onclick="switchDoc('doc_dis')">الانضباط المدرسي</button>
+<button type="button" class="tab-btn " data-doc="doc_vol" data-orient="portrait" data-title="ملف وخطة التطوع الطلابي المدرسي والشهادات 1448هـ (12 صفحة)" onclick="switchDoc('doc_vol')">التطوع والشهادات</button>
     </nav>
   </header>
 
@@ -12797,13 +13323,1413 @@
     </div>
     
         </section></div></div>
+<div id="doc_dis" class="doc-pane " data-orient="portrait"><!-- صفحة 1: الغلاف -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_1">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 1</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_1')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page cover-page">
+    <div class="cover-frame">
+      <div class="cover-top">
+        <div class="cover-org">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء</div>
+        </div>
+        <div class="cover-badge">
+          <div class="yr">1448هـ</div>
+          <div class="tm">قواعد السلوك والمواظبة</div>
+        </div>
+      </div>
+
+      <div class="cover-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="cover-logo" />
+        <div><span class="cover-kicker">بيئة مدرسية آمنة ومنضبطة ومعززة للسلوك الإيجابي</span></div>
+        <h1 class="cover-title">ملف الانضباط المدرسي</h1>
+        <p class="cover-sub">خطة تعزيز الانضباط • قواعد السلوك والمواظبة • سجلات الغياب والتأخر • النماذج الإجرائية والتكريم</p>
+        <div class="cover-divider"></div>
+        <div class="cover-school">
+          <div class="sn">متوسطة الخليل بن أحمد الفراهيدي</div>
+          <div class="sl">محافظة عيون الجواء — منطقة القصيم</div>
+        </div>
+        <div class="cover-stats">
+          <div class="stat-pill"><span class="n">9</span><span class="l">نماذج وسجلات إجرائية</span></div>
+          <div class="stat-pill"><span class="n">5</span><span class="l">برامج تعزيز انضباط</span></div>
+          <div class="stat-pill"><span class="n">95%+</span><span class="l">مستهدف نسبة الحضور</span></div>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="cover-box">
+          <div class="r">وكيل شؤون الطلاب والتوجيه الطلابي</div>
+          <div class="v" style="font-size:11px;">أ. ثاني بن فلاح العنزي • أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div>
+        </div>
+        <div class="cover-box hi">
+          <div class="r">اعتماد مدير المدرسة</div>
+          <div class="v">أ. خالد فضي الرشيدي</div>
+        </div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 2: خطة تعزيز الانضباط المدرسي 1448هـ -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_2">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 2</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_2')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">الخطة التنفيذية</span>
+      <span class="b-title">خطة تعزيز الانضباط المدرسي والحد من الغياب والتأخر الصباحي (1448هـ)</span>
+      <span class="b-code">DIS-1448-PLN</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">أهداف خطة الانضباط المدرسي</div>
+      <div class="box-b">
+        <ul>
+          <li>ترسيخ قيمة احترام الوقت والانتظام الدراسي وتحقيق نسبة حضور يومي لا تقل عن <strong>95%</strong> طوال الفصلين الدراسيين.</li>
+          <li>تطبيق <strong>قواعد السلوك والمواظبة المعتمدة من وزارة التعليم</strong> بروح تربوية وقائية وعلاجية عادلة.</li>
+          <li>تعزيز السلوك الإيجابي وتكريم الطلاب المتميزين في المواظبة (صفر غياب وتأخر) والحد من الغياب قبل الإجازات.</li>
+          <li>بناء شراكة مستمرة مع أولياء الأمور عبر الرصد اليومي والإشعار الفوري في نظام نور وقنوات التواصل الرسمية.</li>
+        </ul>
+      </div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:31%;">البرنامج / الإجراء</th>
+          <th style="width:15%;">أسلوب التنفيذ</th>
+          <th style="width:14%;">التوقيت</th>
+          <th style="width:17%;">جهة التنفيذ</th>
+          <th style="width:18%;">مؤشر التحقق</th>
+        </tr>
+      </thead>
+      <tbody><tr><td class='c-center c-bold'>1</td><td class='c-bold'>التوعية بقواعد السلوك والمواظبة وميثاق الالتزام المدرسي</td><td class='c-center'>الإذاعة + توقيع الميثاق</td><td class='c-center'>ف1 (الأسبوع 1–2)</td><td class='c-center c-green'>وكيل شؤون الطلاب والتوجيه الطلابي</td><td>توقيع 100% من الطلاب وأولياء الأمور</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-bold'>الرصد اليومي الإلكتروني للغياب والتأخر الصباحي عبر نظام نور</td><td class='c-center'>رصد وإشعار فوري</td><td class='c-center'>يومي ومستمر</td><td class='c-center c-green'>وكيل شؤون الطلاب ومعلمو المواد</td><td>انخفاض نسبة الغياب دون عذر والتأخر</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-bold'>حملة الانضباط قبل الإجازات وأسابيع نهاية الفصول الدراسية</td><td class='c-center'>رسائل توعوية + مسابقات</td><td class='c-center'>قبل الإجازات والاختبارات</td><td class='c-center c-green'>الإدارة والوكلاء ورائد النشاط</td><td>تحقيق نسبة حضور 95% فأكثر</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-bold'>برامج تعديل السلوك الفردي وفرص تعويض درجات السلوك الإيجابي</td><td class='c-center'>جلسات + مبادرات تطوعية</td><td class='c-center'>حسب الحالات (مستمر)</td><td class='c-center c-green'>التوجيه الطلابي ولجنة التوجيه</td><td>تحسّن سلوك الحالات المرصودة بنسبة 85% فأكثر</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-bold'>تكريم الطلاب المنضبطين والمتميزين سلوكياً (صفر غياب وتأخر)</td><td class='c-center'>شهادات + لوحة الشرف</td><td class='c-center'>نهاية كل شهر وفصل</td><td class='c-center c-green'>مدير المدرسة ووكيل شؤون الطلاب</td><td>زيادة أعداد الطلاب المنضبطين كل فترة</td></tr></tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">توزيع مسؤوليات الانضباط المدرسي</div>
+      <div class="box-b">
+        <ul>
+          <li><strong>إدارة المدرسة والوكلاء:</strong> الإشراف العام، اعتماد القرارات والإجراءات النظامية، ومتابعة نسب الحضور اليومية في نظام نور.</li>
+          <li><strong>التوجيه الطلابي:</strong> دراسة الحالات الفردية، بناء خطط تعديل السلوك، التواصل التربوي مع الأسر، ورعاية المنضبطين.</li>
+          <li><strong>المعلمون والمناوبون:</strong> رصد الغياب في الحصة الأولى وكل حصة، ضبط الصف إيجابياً، وتوثيق المبادرات السلوكية المتميزة.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (2) — خطة تعزيز الانضباط المدرسي</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 3: مرجع قواعد السلوك والمواظبة وإجراءات الغياب والتأخر -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_3">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 3</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_3')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner alt">
+      <span class="b-tag">المرجع التنظيمي</span>
+      <span class="b-title">ملخص درجات المخالفات السلوكية وضوابط الغياب والتأخر الصباحي (وزارة التعليم)</span>
+      <span class="b-code">DIS-1448-REG</span>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:16%;">درجة المخالفة</th>
+          <th style="width:42%;">أبرز الأمثلة التوضيحية</th>
+          <th style="width:42%;">الإجراءات التربوية والنظامية المتدرجة</th>
+        </tr>
+      </thead>
+      <tbody><tr><td class='c-center c-green'>الدرجة الأولى</td><td>التأخر الصباحي المتكرر، عدم التقيد بالزي المدرسي، النوم أو عدم إحضار الأدوات، العبث غير المؤذي أثناء الحصة.</td><td>تنبيه شفهي تربوي ← إشعار ولي الأمر ← أخذ تعهد خطي ← إحالة للتوجيه الطلابي عند التكرار.</td></tr><tr><td class='c-center c-green'>الدرجة الثانية</td><td>الهروب من الحصة الدراسية، إثارة الفوضى المتكررة، إتلاف ممتلكات المدرسة بشكل محدود، استخدام الجوال دون إذن.</td><td>إشعار واستدعاء ولي الأمر ← تعهد خطي ← خطة تعديل سلوك + فرص تعويض سلوكي ← حسم وفق اللائحة.</td></tr><tr><td class='c-center c-green'>الدرجة الثالثة</td><td>الإساءة اللفظية أو التنمر، المشاجرة غير المصحوبة بإصابة، إحضار مواد ممنوعة غير خطرة، التعدي على ممتلكات الزملاء.</td><td>ضبط واقعة سري ← استدعاء ولي الأمر ← اجتماع لجنة التوجيه الطلابي ← برنامج تعديل سلوك + حسم نظامي.</td></tr><tr><td class='c-center c-green'>الدرجة الرابعة</td><td>الإساءة للرموز الدينية أو الوطنية، التنمر الجسدي أو الإلكتروني الجسيم، التدخين أو إحضار أدوات خطرة، الاعتداء المؤذي.</td><td>محضر ضبط فوري ← لجنة التوجيه الطلابي ← تطبيق الإجراء النظامي المعتمد وإشعار إدارة التعليم عند اللزوم.</td></tr><tr><td class='c-center c-green'>الدرجة الخامسة</td><td>المخالفات الجسيمة عالية الخطورة أو حالات الإيذاء والإهمال التي تهدد سلامة المجتمع المدرسي.</td><td>إجراءات عاجلة فورية وفق لائحة السلوك والمواظبة وإبلاغ الجهات المختصة وإدارة التعليم (ومركز البلاغات 1919 للحماية).</td></tr></tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">ضوابط وإجراءات الغياب دون عذر والتأخر الصباحي (نظام نور)</div>
+      <div class="box-b">
+        <ul>
+          <li><strong>الرصد والإشعار اليومي:</strong> يُرصد غياب وتأخر الطالب يومياً في نظام نور ويُشعر ولي الأمر إلكترونياً في اليوم نفسه.</li>
+          <li><strong>الأعذار المقبولة:</strong> التقارير الطبية المعتمدة، أو الظروف الأسرية والطارئة المثبتة وفق الضوابط الوزارية.</li>
+          <li><strong>تدرّج معالجة الغياب دون عذر:</strong> (3 أيام) تنبيه وإشعار أول ← (5 أيام) استدعاء ولي الأمر وتعهد خطي وإحالة للتوجيه الطلابي ← (10 أيام) إنذار ولجنة التوجيه وخطة علاجية ← تجاوز النسبة النظامية المحددة (10%) يعرّض الطالب للإجراءات النظامية المعتمدة.</li>
+          <li><strong>تعزيز السلوك الإيجابي وفرص التعويض:</strong> يُمنح الطالب فرصاً لتعويض درجات السلوك عبر الالتزام الملحوظ والمشاركة في برامج التطوع المدرسي والأنشطة الإيجابية.</li>
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (3) — مرجع قواعد السلوك والمواظبة وضوابط الغياب</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 4: نموذج (1) ميثاق وعقد الالتزام المدرسي -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_4">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 4</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_4')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (1) — الالتزام المدرسي</span>
+      <span class="b-title">ميثاق الالتزام بقواعد السلوك والمواظبة والانضباط المدرسي</span>
+      <span class="b-code">DIS-01</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">اسم الطالب</th><td style="width:36%;"><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:16%;">الصف / الفصل</th><td style="width:32%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>اسم ولي الأمر</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th>رقم الجوال</th><td>05<span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">تعهد والتزام الطالب بالانضباط المدرسي</div>
+      <div class="box-b">
+        أُقرّ أنا الطالب الموضح اسمي أعلاه باطلاعي على قواعد السلوك والمواظبة في <strong>متوسطة الخليل بن أحمد الفراهيدي</strong>، وألتزم بما يلي:
+        <ul style="margin-top:5px;">
+          <li>الحضور المبكر والانتظام في الاصطفاف الصباحي وعدم الغياب أو التأخر إلا بعذر نظامي مقبول.</li>
+          <li>الالتزام بالزي المدرسي الرسمي والمظهر اللائق والمحافظة على النظافة الشخصية والعامة.</li>
+          <li>احترام المعلمين والإداريين والزملاء والالتزام بالهدوء والانضباط داخل الفصول والمرافق وأداء صلاة الظهر جماعة.</li>
+          <li>المحافظة على ممتلكات المدرسة وأجهزتها ومرافقها (الفصول، المعمل، مصادر التعلم، المصلى، الفناء).</li>
+          <li>الالتزام بعدم إحضار الجوال أو أي ممنوعات، وتجنب التنمر أو الإساءة اللفظية أو الإلكترونية.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-h">إقرار ولي الأمر بالشراكة والمتابعة</div>
+      <div class="box-b" style="line-height:1.9;">
+        أُقرّ أنا ولي أمر الطالب بالاطلاع على قواعد السلوك والمواظبة وضوابط الغياب المعتمدة من وزارة التعليم، وأتعهد بالتعاون المستمر مع إدارة المدرسة والتوجيه الطلابي في متابعة حضور ابني وانضباطه السلوكي وتحصيله الدراسي طوال العام الدراسي <strong>1448هـ</strong>.<br/>
+        <strong>توقيع الطالب:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>توقيع ولي الأمر:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>التاريخ:</strong> <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (4) — نموذج (1): ميثاق الالتزام المدرسي</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 5: نموذج (2) سجل الرصد اليومي للغياب والتأخر -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_5">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 5</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_5')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (2) — المواظبة اليومية</span>
+      <span class="b-title">سجل الرصد اليومي للغياب والتأخر الصباحي والاستئذان وإشعار ولي الأمر</span>
+      <span class="b-code">DIS-02</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:14%;">اليوم</th><td style="width:18%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:14%;">التاريخ</th><td style="width:24%;"><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ</td><th style="width:14%;">نسبة الحضور</th><td style="width:16%;"><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> %</td></tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:27%;">اسم الطالب</th>
+          <th style="width:10%;">الصف</th>
+          <th style="width:14%;">الحالة (غياب/تأخر/استئذان)</th>
+          <th style="width:12%;">بعذر / بدون</th>
+          <th style="width:15%;">تواصل ولي الأمر</th>
+          <th style="width:17%;">الإجراء المتخذ</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.2mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>13</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.2mm;'><td class='c-center c-bold'>14</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (5) — نموذج (2): سجل الرصد اليومي للغياب والتأخر</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 6: نموذج (3) إشعار واستدعاء ولي الأمر + تعهد مواظبة -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_6">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 6</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_6')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (3) — التواصل الأسري</span>
+      <span class="b-title">إشعار ودعوة ولي الأمر بشأن الغياب أو التأخر المتكرر + تعهد خطي بالمواظبة</span>
+      <span class="b-code">DIS-03</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">أولاً: إشعار ودعوة ولي الأمر</div>
+      <div class="box-b" style="line-height:1.9;">
+        المكرم ولي أمر الطالب / <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> بالصف / <span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> سلمه الله،،<br/>
+        السلام عليكم ورحمة الله وبركاته،، نفيدكم بأنه لوحظ على ابنكم خلال الفترة الماضية:<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> غياب متكرر بدون عذر مقبول (عدد الأيام: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> يوماً) &nbsp;&nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تأخر صباحي متكرر (عدد المرات: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> مرات)<br/>
+        وحرصاً على مصلحته التعليمية ومواظبته وفق لائحة السلوك والمواظبة، نأمل حضوركم للمدرسة يوم <span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> الموافق <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ الساعة: <span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> للتنسيق مع وكيل شؤون الطلاب والتوجيه الطلابي.
+      </div>
+    </div>
+
+    <div class="box" style="flex:1;">
+      <div class="box-h">ثانياً: محضر لقاء ولي الأمر والتعهد الخطي بالمواظبة والحضور</div>
+      <div class="box-b" style="line-height:2.0;">
+        أسباب الغياب / التأخر كما أوضحها الطالب وولي أمره: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <strong>التعهد الخطي:</strong> أتعهد أنا الطالب <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> وبمتابعة ولي أمري <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        بالالتزام التام بالحضور اليومي المبكر وعدم الغياب إلا بعذر رسمي مقبول، وأتحمل الإجراءات النظامية وفق قواعد السلوك والمواظبة في حال التكرار.<br/>
+        <strong>توقيع الطالب:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; <strong>توقيع ولي الأمر:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; <strong>التاريخ:</strong> <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب / التوجيه الطلابي</div><div class="sig-name" style="font-size:10px;">أ. ثاني العنزي • التوجيه الطلابي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (6) — نموذج (3): إشعار ولي الأمر وتعهد المواظبة</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 7: نموذج (4) رصد مشكلة سلوكية + إحالة للتوجيه الطلابي -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_7">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 7</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_7')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (4) — الرصد والإحالة</span>
+      <span class="b-title">نموذج رصد مشكلة سلوكية داخل المدرسة وإحالة طالب إلى التوجيه الطلابي</span>
+      <span class="b-code">DIS-04</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">اسم الطالب</th><td style="width:36%;"><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:16%;">الصف / الفصل</th><td style="width:32%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>تاريخ الرصد</th><td><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ | الحصة: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th>راصد الحالة</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>تصنيف المشكلة</th><td colspan="3"><span class="chk-box inline-chk" title="اضغط للتحديد"></span> درجة أولى &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> درجة ثانية &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> درجة ثالثة &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> درجة رابعة &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تأخر / غياب &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تحصيل دراسي</td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">وصف السلوك المرصود والإجراءات التربوية الأولية المنفذة من المعلم / الوكيل</div>
+      <div class="box-b" style="line-height:2.0;">
+        وصف المشكلة: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        الإجراء التربوي الأولي المتخذ: <span class="chk-box inline-chk" title="اضغط للتحديد"></span> توجيه فردي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تنبيه تربوي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تعديل مقعد &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تواصل مع ولي الأمر &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> إحالة للتوجيه الطلابي
+      </div>
+    </div>
+
+    <div class="box" style="flex:1;">
+      <div class="box-h">مرئيات وإجراءات التوجيه الطلابي (يُعبأ من قِبل التوجيه الطلابي بسرية)</div>
+      <div class="box-b" style="line-height:2.0;">
+        تاريخ استلام الإحالة: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ &nbsp;|&nbsp; الجلسة الإرشادية الأولى: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ<br/>
+        التشخيص التربوي والتوصية العلاجية: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        هل تتطلب خطة تعديل سلوك فردية (نموذج 5)؟ &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> نعم &nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> لا &nbsp;&nbsp;|&nbsp;&nbsp; هل تم التواصل مع ولي الأمر؟ &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> نعم &nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> لا
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">التوجيه الطلابي</div><div class="sig-name" style="font-size:10px;">أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (7) — نموذج (4): رصد مشكلة سلوكية وإحالة للتوجيه الطلابي</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 8: نموذج (5) خطة تعديل السلوك وفرص التعويض -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_8">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 8</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_8')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (5) — العلاج والتعويض</span>
+      <span class="b-title">خطة تعديل السلوك الفردية وفرص تعويض درجات السلوك الإيجابي</span>
+      <span class="b-code">DIS-05</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">اسم الطالب</th><td style="width:36%;"><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:16%;">الصف / الفصل</th><td style="width:32%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>السلوك المستهدف</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th>مدة الخطة</th><td>من <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span>/<span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> إلى <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span>/<span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span>/1448هـ</td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">أولاً: السلوك البديل الإيجابي وأساليب التعديل والتعزيز</div>
+      <div class="box-b" style="line-height:1.85;">
+        السلوك البديل المطلوب تحقيقه: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        الأساليب المستخدمة: <span class="chk-box inline-chk" title="اضغط للتحديد"></span> الإرشاد الفردي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> التعاقد السلوكي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> التعزيز الإيجابي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> الإشراك في التطوع المدرسي &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> متابعة الأسرة
+      </div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:14%;">الأسبوع</th>
+          <th style="width:28%;">السلوك الإيجابي / فرصة التعويض المنفذة</th>
+          <th style="width:18%;">درجة الالتزام</th>
+          <th style="width:18%;">الدرجات المعوّضة</th>
+          <th style="width:22%;">ملاحظات المتابعة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="height:10mm;"><td class="c-center c-bold">الأسبوع (1)</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:10mm;"><td class="c-center c-bold">الأسبوع (2)</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:10mm;"><td class="c-center c-bold">الأسبوع (3)</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:10mm;"><td class="c-center c-bold">الأسبوع (4)</td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">ثانياً: التقييم الختامي لمدى تحسّن السلوك وتعويض الدرجات</div>
+      <div class="box-b">النتيجة: <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تحسّن ملحوظ وإغلاق الخطة &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> تحسّن جزئي (تمديد المتابعة) &nbsp;|&nbsp; إجمالي الدرجات المعوّضة: <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> درجة</div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">التوجيه الطلابي</div><div class="sig-name" style="font-size:10px;">أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (8) — نموذج (5): خطة تعديل السلوك وفرص التعويض</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 9: نموذج (6) محضر ضبط واقعة سلوكية (سري) + تعهد سلوكي -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_9">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 9</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_9')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner alt">
+      <span class="b-tag">نموذج (6) — ضبط وتوثيق</span>
+      <span class="b-title">محضر ضبط واقعة سلوكية وتعهد سلوكي خطي</span>
+      <span class="badge-secret">سري — لجنة التوجيه الطلابي</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">اليوم والتاريخ</th><td style="width:34%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> — <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ</td><th style="width:16%;">الوقت والمكان</th><td style="width:34%;">الساعة <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | المكان: <span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>اسم الطالب</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th>الصف / الفصل</th><td><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">أولاً: تفاصيل الواقعة وأقوال الطالب والشهود (بموضوعية وسرية)</div>
+      <div class="box-b" style="line-height:2.1;">
+        وقائع الحالة: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        أقوال الطالب: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        الإجراء المتخذ وفق قواعد السلوك والمواظبة: <span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span>
+      </div>
+    </div>
+
+    <div class="box" style="flex:1;">
+      <div class="box-h">ثانياً: التعهد السلوكي الخطي للطالب وإقرار ولي الأمر</div>
+      <div class="box-b" style="line-height:2.0;">
+        أتعهد أنا الطالب <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> بعدم تكرار هذا السلوك مستقبلاً والالتزام الكامل بقواعد السلوك والمواظبة وتعليمات المدرسة، وفي حال التكرار أتحمل الإجراءات النظامية المقررة.<br/>
+        <strong>توقيع الطالب:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; <strong>ولي الأمر (الاسم والتوقيع):</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+        <strong>أعضاء لجنة الضبط:</strong> 1) <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; 2) <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span>
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (9) — نموذج (6): محضر ضبط واقعة سلوكية (سري)</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 10: نموذج (7) سجل الطلاب المنضبطين والمتميزين سلوكياً -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_10">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 10</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_10')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (7) — تعزيز السلوك الإيجابي</span>
+      <span class="b-title">سجل تكريم الطلاب المنضبطين والمتميزين في المواظبة (صفر غياب وتأخر)</span>
+      <span class="b-code">DIS-07</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">الفترة / الشهر</th><td style="width:34%;"><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:16%;">الفصل الدراسي</th><td style="width:34%;"><span class="chk-box inline-chk" title="اضغط للتحديد"></span> الفصل الأول &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> الفصل الثاني (1448هـ)</td></tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:32%;">اسم الطالب المتميز في الانضباط</th>
+          <th style="width:13%;">الصف / الفصل</th>
+          <th style="width:13%;">أيام الغياب</th>
+          <th style="width:22%;">نوع التكريم / الحافز</th>
+          <th style="width:14%;">توقيع الاستلام</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.5mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.5mm;'><td class='c-center c-bold'>13</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (10) — نموذج (7): سجل الطلاب المنضبطين (صفر غياب)</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 11: نموذج (8) شهادة تميز في الانضباط والمواظبة -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_11">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 11</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_11')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    <div class="cert-frame">
+      <div class="cover-top" style="border-bottom-color:#C8A656;">
+        <div class="cover-org" style="text-align:right;">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+        </div>
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" style="width:125px;height:auto;" />
+      </div>
+
+      <div style="margin:auto 0;">
+        <div style="display:inline-block;background:#0B5D4B;color:#fff;padding:4px 22px;border-radius:999px;font-family:'Noto Kufi Arabic';font-size:11.5px;margin-bottom:8px;">
+          برنامج تعزيز الانضباط المدرسي والسلوك الإيجابي — 1448هـ
+        </div>
+        <h1 class="cert-title">شهادة تميّز في الانضباط والمواظبة</h1>
+        <div class="cert-sub">«الانضباط طريق النجاح والتميّز»</div>
+        <div class="cert-body">
+          تتقدم إدارة <strong>متوسطة الخليل بن أحمد الفراهيدي</strong> بعيون الجواء بخالص الشكر والتقدير للطالب المنضبط:<br/>
+          <strong><span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong><br/>
+          بالصف: <strong><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> &nbsp; تقديراً لمواظبته المثالية وتميّزه السلوكي والتزامه بالحضور المبكر<br/>
+          (صفر غياب وتأخر) خلال الفترة: <strong><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> للعام الدراسي <strong>1448هـ</strong>،<br/>
+          سائلين الله له دوام التوفيق والنجاح والتميّز.
+        </div>
+      </div>
+
+      <div class="sig-row" style="margin-top:12px;">
+        <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+        <div class="sig-card pr"><div class="sig-role">مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 12: نموذج (9) التقرير الإحصائي للانضباط وشواهد التنفيذ -->
+  <div class="page-wrapper" data-page-id="doc_dis_p_12">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 12</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_dis_p_12')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف الانضباط المدرسي وقواعد السلوك والمواظبة</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج (9) — التقرير والشواهد</span>
+      <span class="b-title">التقرير الإحصائي للانضباط المدرسي وشواهد تكريم المنضبطين (1448هـ)</span>
+      <span class="b-code">DIS-09</span>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:20%;">الشهر / الفترة</th>
+          <th style="width:16%;">نسبة الحضور %</th>
+          <th style="width:16%;">حالات التأخر المعالجة</th>
+          <th style="width:16%;">الطلاب المكرمون</th>
+          <th style="width:32%;">أبرز الإجراءات التحسينية المنفذة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="height:9mm;"><td class="c-center c-bold">الشهر الأول</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:9mm;"><td class="c-center c-bold">الشهر الثاني</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:9mm;"><td class="c-center c-bold">الشهر الثالث</td><td></td><td></td><td></td><td></td></tr>
+        <tr style="height:9mm;"><td class="c-center c-bold">الشهر الرابع / الختام</td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <div class="row-flex" style="margin-bottom:8px;">
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_dis_img_1">
+        <div class="ev-t">شاهد (1): لقطة من الانتظام في الطابور الصباحي أو الإذاعة التوعوية</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_dis_img_2">
+        <div class="ev-t">شاهد (2): لقطة من تكريم الطلاب المتميزين في الانضباط والمواظبة</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف الانضباط المدرسي وقواعد السلوك والمواظبة — 1448هـ</span>
+      <span>صفحة (12) — نموذج (9): التقرير الإحصائي وشواهد الانضباط</span>
+    </div>
+    
+  </section></div></div>
+<div id="doc_vol" class="doc-pane " data-orient="portrait"><!-- صفحة 1: الغلاف -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_1">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 1</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_1')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page cover-page">
+    <div class="cover-frame">
+      <div class="cover-top">
+        <div class="cover-org">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء</div>
+        </div>
+        <div class="cover-badge">
+          <div class="yr">1448هـ</div>
+          <div class="tm">رؤية السعودية 2030</div>
+        </div>
+      </div>
+
+      <div class="cover-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="cover-logo" />
+        <div><span class="cover-kicker">غرس قيم العطاء والمسؤولية الاجتماعية والعمل التطوعي</span></div>
+        <h1 class="cover-title">ملف وخطة التطوع الطلابي المدرسي</h1>
+        <p class="cover-sub">خطة المبادرات التطوعية داخل المدرسة • كشوف المتطوعين والساعات • شهادات التطوع المعتمدة</p>
+        <div class="cover-divider"></div>
+        <div class="cover-school">
+          <div class="sn">متوسطة الخليل بن أحمد الفراهيدي</div>
+          <div class="sl">محافظة عيون الجواء — منطقة القصيم</div>
+        </div>
+        <div class="cover-stats">
+          <div class="stat-pill"><span class="n">8</span><span class="l">برامج تطوعية داخلية</span></div>
+          <div class="stat-pill"><span class="n">46</span><span class="l">ساعة تطوعية متاحة/فصل</span></div>
+          <div class="stat-pill"><span class="n">2</span><span class="l">نموذجا شهادات تطوع</span></div>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="cover-box">
+          <div class="r">إشراف النشاط الطلابي والتوجيه</div>
+          <div class="v" style="font-size:11px;">رائد النشاط • أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div>
+        </div>
+        <div class="cover-box hi">
+          <div class="r">اعتماد مدير المدرسة</div>
+          <div class="v">أ. خالد فضي الرشيدي</div>
+        </div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 2: خطة البرامج التطوعية الثمانية داخل المدرسة -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_2">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 2</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_2')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">الخطة السنوية للتطوع</span>
+      <span class="b-title">خطة البرامج والمبادرات التطوعية للطلاب داخل المدرسة (1448هـ)</span>
+      <span class="b-code">VOL-1448-PLN</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">الهدف العام وضوابط التطوع الطلابي المدرسي</div>
+      <div class="box-b">
+        غرس ثقافة العمل التطوعي والمسؤولية والقيادة في نفوس طلاب المرحلة المتوسطة عبر برامج منظمة داخل المدرسة، <strong>تُنفّذ خارج أوقات الحصص الدراسية الأساسية</strong> (في الفسحة، صلاة الظهر، الطابور، وحصص النشاط)، وتُوثّق ساعاتها ويُمنح الطالب المشارك <strong>شهادة تطوع مدرسية معتمدة</strong>.
+      </div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:4%;">م</th>
+          <th style="width:19%;">اسم البرنامج التطوعي</th>
+          <th style="width:11%;">المجال</th>
+          <th style="width:30%;">وصف المهام التطوعية للطالب</th>
+          <th style="width:12%;">وقت التنفيذ</th>
+          <th style="width:10%;">الساعات</th>
+          <th style="width:14%;">المشرف</th>
+        </tr>
+      </thead>
+      <tbody><tr><td class='c-center c-bold'>1</td><td class='c-green'>فرسان النظام في الفسحة والمقصف</td><td class='c-center'>تنظيمي</td><td>تنظيم صفوف الطلاب أمام المقصف المدرسي وفي الساحات أثناء الفسحة، والمحافظة على الهدوء والنظافة.</td><td class='c-center'>الفسحة اليومية</td><td class='c-center c-bold'>6 ساعات / فصل</td><td class='c-center'>وكيل شؤون الطلاب والمناوبون</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-green'>سفراء المصلى وتنظيم صلاة الظهر</td><td class='c-center'>ديني وتنظيمي</td><td>تنظيم دخول الطلاب للوضوء والمصلى، تسوية الصفوف، ترتيب الأحذية والمصاحف، والهدوء أثناء صلاة الظهر.</td><td class='c-center'>وقت صلاة الظهر</td><td class='c-center c-bold'>6 ساعات / فصل</td><td class='c-center'>معلمو التربية الإسلامية والوكيل</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-green'>أصدقاء الطابور الصباحي والانصراف الآمن</td><td class='c-center'>تنظيمي وسلامة</td><td>مساعدة المناوبين في تنظيم اصطفاف الفصول صباحاً وتوجيه الطلاب نحو الخروج الآمن عند الانصراف.</td><td class='c-center'>الاصطفاف والانصراف</td><td class='c-center c-bold'>5 ساعات / فصل</td><td class='c-center'>المناوبون ومنسق السلامة</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-green'>أصدقاء مصادر التعلم والمكتبة</td><td class='c-center'>ثقافي وتقني</td><td>ترتيب الكتب والمقاعد والأجهزة في مصادر التعلم ومساعدة الزملاء في البحث والقراءة.</td><td class='c-center'>حصة النشاط / الفسحة</td><td class='c-center c-bold'>5 ساعات / فصل</td><td class='c-center'>معلم مصادر التعلم</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-green'>مبادرة «مدرستي خضراء» والوعي البيئي</td><td class='c-center'>بيئي</td><td>العناية بتشجير فناء المدرسة وحملات النظافة الصفية والتوعية بترشيد المياه والكهرباء.</td><td class='c-center'>حصة النشاط + السعودية الخضراء</td><td class='c-center c-bold'>6 ساعات / فصل</td><td class='c-center'>رائد النشاط ومعلمو العلوم</td></tr><tr><td class='c-center c-bold'>6</td><td class='c-green'>المعلم الصغير (المرشد الزميل)</td><td class='c-center'>تعليمي</td><td>مساعدة الطلاب المتفوقين لزملائهم في جدول الضرب والقراءة ومراجعة الدروس في مصادر التعلم.</td><td class='c-center'>حصص النشاط والتقوية</td><td class='c-center c-bold'>8 ساعات / فصل</td><td class='c-center'>التوجيه الطلابي ومعلمو المواد</td></tr><tr><td class='c-center c-bold'>7</td><td class='c-green'>سقيا الماء وإكرام العاملين وصدقة الكتاب</td><td class='c-center'>اجتماعي وإنساني</td><td>تقديم المياه الباردة لعمال النظافة والصيانة بالمدرسة، وجمع وحفظ الكتب الصالحة لإعادة الاستفادة.</td><td class='c-center'>بداية ونهاية كل فصل</td><td class='c-center c-bold'>4 ساعات / فصل</td><td class='c-center'>رائد النشاط والتوجيه الطلابي</td></tr><tr><td class='c-center c-bold'>8</td><td class='c-green'>فريق التنظيم والإعلام في المناسبات الوطنية</td><td class='c-center'>وطني وإعلامي</td><td>الاستقبال والتنظيم والتوثيق وتجهيز الحائط الإلكتروني في اليوم الوطني 96 ويوم التأسيس والاحتفالات.</td><td class='c-center'>المناسبات الوطنية</td><td class='c-center c-bold'>6 ساعات / فصل</td><td class='c-center'>رائد النشاط والإدارة</td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">رائد النشاط / منسق التطوع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (2) — خطة برامج التطوع الطلابي الثمانية</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 3: استمارة تسجيل الطالب المتطوع وموافقة ولي الأمر -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_3">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 3</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_3')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">نموذج تسجيل</span>
+      <span class="b-title">استمارة تسجيل الطالب المتطوع وموافقة ولي الأمر (تُوزّع على الطلاب)</span>
+      <span class="b-code">VOL-REG</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:16%;">اسم الطالب</th><td style="width:36%;"><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th style="width:16%;">الصف / الفصل</th><td style="width:32%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td></tr>
+        <tr><th>رقم جوال ولي الأمر</th><td>05<span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td><th>الفصل الدراسي</th><td><span class="chk-box inline-chk" title="اضغط للتحديد"></span> الفصل الأول &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> الفصل الثاني (1448هـ)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-h">أولاً: اختر المبادرات التطوعية التي ترغب بالمشاركة فيها داخل المدرسة (يمكن اختيار أكثر من مبادرة)</div>
+      <div class="box-b" style="line-height:2.05;">
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>1. فرسان النظام في الفسحة والمقصف</strong> (تنظيم الطلاب والنظافة أثناء الفسحة — 6 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>2. سفراء المصلى وتنظيم صلاة الظهر</strong> (تنظيم الوضوء ودخول المصلى والصفوف — 6 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>3. أصدقاء الطابور الصباحي والانصراف الآمن</strong> (تنظيم الاصطفاف والخروج الآمن — 5 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>4. أصدقاء مصادر التعلم والمكتبة</strong> (تنظيم الكتب والأجهزة ومساعدة الزملاء — 5 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>5. مبادرة «مدرستي خضراء» والوعي البيئي</strong> (التشجير والنظافة وترشيد الموارد — 6 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>6. المعلم الصغير (المرشد الزميل)</strong> (دعم الزملاء في القراءة وجدول الضرب — 8 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>7. سقيا الماء وإكرام العاملين وصدقة الكتاب</strong> (إكرام العمال وحفظ الكتب — 4 ساعات)<br/>
+        <span class="chk-box inline-chk" title="اضغط للتحديد"></span> <strong>8. فريق التنظيم والإعلام في المناسبات الوطنية</strong> (التنظيم والحائط الإلكتروني — 6 ساعات)
+      </div>
+    </div>
+
+    <div class="box" style="flex:1;">
+      <div class="box-h">ثانياً: تعهد الطالب المتطوع وموافقة ولي الأمر</div>
+      <div class="box-b" style="line-height:2.0;">
+        <strong>تعهد الطالب:</strong> أتعهد بالالتزام بالتعليمات واللباقة في التعامل مع زملائي، وأداء مهامي التطوعية بأمانة دون أي تقصير في حصصي الدراسية.<br/>
+        <strong>موافقة ولي الأمر:</strong> أوافق أنا ولي أمر الطالب على مشاركة ابني في البرامج التطوعية المدرسية المحددة أعلاه داخل المدرسة خلال العام الدراسي 1448هـ.<br/>
+        <strong>اسم ولي الأمر:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; <strong>التوقيع:</strong> <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> &nbsp;|&nbsp; <strong>التاريخ:</strong> <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / <span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> / 1448هـ
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">رائد النشاط / منسق التطوع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (3) — استمارة تسجيل الطالب المتطوع وموافقة ولي الأمر</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 4: مبادرة (1) فرسان النظام في الفسحة والمقصف -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_4">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 4</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_4')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">مبادرة تطوعية (1)</span>
+      <span class="b-title">برنامج «فرسان النظام في الفسحة والمقصف» — بطاقة التنفيذ وكشف المتطوعين</span>
+      <span class="b-code">VOL-01</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:17%;">المشرف المنفذ</th><td style="width:33%;">وكيل شؤون الطلاب والمناوبون</td><th style="width:17%;">وقت التنفيذ</th><td style="width:33%;">أثناء الفسحة اليومية (6 ساعات / فصل)</td></tr>
+        <tr><th>المهام التطوعية</th><td colspan="3">تنظيم صفوف الطلاب أمام المقصف المدرسي، إرشاد الزملاء للمحافظة على نظافة الساحة، ومتابعة عودة الطلاب للفصول فور قرع الجرس.</td></tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:32%;">اسم الطالب المتطوع</th>
+          <th style="width:13%;">الصف / الفصل</th>
+          <th style="width:17%;">أيام المناوبة التطوعية</th>
+          <th style="width:12%;">عدد الساعات</th>
+          <th style="width:20%;">التقييم / تسليم الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.4mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (4) — مبادرة (1): فرسان النظام في الفسحة والمقصف</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 5: مبادرة (2) سفراء المصلى وتنظيم صلاة الظهر -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_5">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 5</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_5')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">مبادرة تطوعية (2)</span>
+      <span class="b-title">برنامج «سفراء المصلى وتنظيم صلاة الظهر» — بطاقة التنفيذ وكشف المتطوعين</span>
+      <span class="b-code">VOL-02</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:17%;">المشرف المنفذ</th><td style="width:33%;">معلمو التربية الإسلامية ووكيل شؤون الطلاب</td><th style="width:17%;">وقت التنفيذ</th><td style="width:33%;">وقت صلاة الظهر يومياً (6 ساعات / فصل)</td></tr>
+        <tr><th>المهام التطوعية</th><td colspan="3">تنظيم الطلاب عند مواضئ الوضوء، ترتيب دخول الصفوف للمصلى بهدوء وخشوع، تسوية الصفوف، وترتيب المصاحف والأحذية بعد الصلاة.</td></tr>
+      </tbody>
+    </table>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:32%;">اسم الطالب المتطوع</th>
+          <th style="width:13%;">الصف / الفصل</th>
+          <th style="width:17%;">المهمة (وضوء / صفوف / مصاحف)</th>
+          <th style="width:12%;">عدد الساعات</th>
+          <th style="width:20%;">التقييم / تسليم الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.4mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">مشرف المصلى / معلم التربية الإسلامية</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (5) — مبادرة (2): سفراء المصلى وتنظيم صلاة الظهر</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 6: مبادرتا (3 و 4) الطابور الصباحي + مصادر التعلم -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_6">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 6</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_6')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">مبادرتا (3 و 4)</span>
+      <span class="b-title">كشف متطوعي «الطابور الصباحي والانصراف الآمن» و«أصدقاء مصادر التعلم»</span>
+      <span class="b-code">VOL-03/04</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">تحديد المبادرة: &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (3) أصدقاء الطابور الصباحي والانصراف الآمن (5 ساعات) &nbsp;&nbsp;|&nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (4) أصدقاء مصادر التعلم والمكتبة (5 ساعات)</div>
+      <div class="box-b"><strong>الأدوار التطوعية:</strong> مساعدة المناوبين في اصطفاف الفصول والانصراف الآمن، أو تنظيم الكتب والأجهزة والمقاعد ومساعدة الزملاء داخل مصادر التعلم.</div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:31%;">اسم الطالب المتطوع</th>
+          <th style="width:12%;">الصف</th>
+          <th style="width:21%;">اسم المبادرة (طابور / مصادر)</th>
+          <th style="width:11%;">الساعات</th>
+          <th style="width:19%;">التقييم / الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.4mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">مشرف المبادرة / معلم مصادر التعلم</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (6) — مبادرتا الطابور الصباحي وأصدقاء مصادر التعلم</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 7: مبادرتا (5 و 6) مدرستي خضراء + المعلم الصغير -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_7">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 7</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_7')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">مبادرتا (5 و 6)</span>
+      <span class="b-title">كشف متطوعي «مدرستي خضراء» و«المعلم الصغير (المرشد الزميل)»</span>
+      <span class="b-code">VOL-05/06</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">تحديد المبادرة: &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (5) مدرستي خضراء والوعي البيئي (6 ساعات) &nbsp;&nbsp;|&nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (6) المعلم الصغير / المرشد الزميل (8 ساعات)</div>
+      <div class="box-b"><strong>الأدوار التطوعية:</strong> العناية بالتشجير والنظافة والترشيد البيئي بالمدرسة، أو مساعدة الطلاب المتفوقين لزملائهم في القراءة وجدول الضرب ومراجعة الدروس بمصادر التعلم.</div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:31%;">اسم الطالب المتطوع</th>
+          <th style="width:12%;">الصف</th>
+          <th style="width:21%;">المبادرة / المادة المدعومة</th>
+          <th style="width:11%;">الساعات</th>
+          <th style="width:19%;">التقييم / الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.4mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">التوجيه الطلابي / رائد النشاط</div><div class="sig-name" style="font-size:10px;">أ. فهد عثمان السنتلي — أ. إبراهيم سليمان الوطبان</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (7) — مبادرتا مدرستي خضراء والمعلم الصغير</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 8: مبادرتا (7 و 8) سقيا الماء وصدقة الكتاب + تنظيم المناسبات الوطنية -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_8">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 8</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_8')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">مبادرتا (7 و 8)</span>
+      <span class="b-title">كشف متطوعي «سقيا الماء وصدقة الكتاب» و«تنظيم المناسبات الوطنية»</span>
+      <span class="b-code">VOL-07/08</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">تحديد المبادرة: &nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (7) سقيا الماء وإكرام العاملين وصدقة الكتاب (4 ساعات) &nbsp;&nbsp;|&nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> (8) تنظيم وإعلام المناسبات الوطنية (6 ساعات)</div>
+      <div class="box-b"><strong>الأدوار التطوعية:</strong> تقديم المياه لعمال النظافة والصيانة وجمع الكتب الصالحة، أو الاستقبال والتنظيم والتوثيق وتجهيز الحائط الإلكتروني في اليوم الوطني 96 ويوم التأسيس والاحتفالات.</div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:6%;">م</th>
+          <th style="width:31%;">اسم الطالب المتطوع</th>
+          <th style="width:12%;">الصف</th>
+          <th style="width:21%;">المبادرة / المناسبة</th>
+          <th style="width:11%;">الساعات</th>
+          <th style="width:19%;">التقييم / الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.4mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.4mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">رائد النشاط</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (8) — مبادرتا سقيا الماء وتنظيم المناسبات الوطنية</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 9: السجل العام لرصد ساعات التطوع الطلابي بالمدرسة -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_9">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 9</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_9')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner alt">
+      <span class="b-tag">السجل التوثيقي الشامل</span>
+      <span class="b-title">السجل العام لرصد ساعات التطوع الطلابي وتسليم الشهادات (1448هـ)</span>
+      <span class="b-code">VOL-LOG</span>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:27%;">اسم الطالب المتطوع</th>
+          <th style="width:10%;">الصف</th>
+          <th style="width:24%;">اسم المبادرة / البرنامج التطوعي</th>
+          <th style="width:12%;">الفترة</th>
+          <th style="width:10%;">الساعات</th>
+          <th style="width:12%;">استلام الشهادة</th>
+        </tr>
+      </thead>
+      <tbody><tr style='height:9.0mm;'><td class='c-center c-bold'>1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>3</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>4</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>5</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>6</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>7</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>8</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>9</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>10</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>11</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>12</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>13</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>14</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style='height:9.0mm;'><td class='c-center c-bold'>15</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">رائد النشاط / منسق التطوع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (9) — السجل العام لرصد ساعات التطوع الطلابي</span>
+    </div>
+    
+  </section></div>
+
+  <!-- صفحة 10: شهادة التطوع (النموذج الأول — شهادة إتمام برنامج تطوعي بالساعات) -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_10">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 10</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_10')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    <div class="cert-frame">
+      <div class="cover-top" style="border-bottom-color:#C8A656;">
+        <div class="cover-org" style="text-align:right;">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+        </div>
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" style="width:125px;height:auto;" />
+      </div>
+
+      <div style="margin:auto 0;">
+        <div style="display:inline-block;background:#0B5D4B;color:#fff;padding:4px 22px;border-radius:999px;font-family:'Noto Kufi Arabic';font-size:11.5px;margin-bottom:8px;">
+          برنامج التطوع الطلابي المدرسي — رؤية السعودية 2030
+        </div>
+        <h1 class="cert-title">شهادة مشاركة وعمل تطوعي</h1>
+        <div class="cert-sub">«وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ»</div>
+        <div class="cert-body">
+          تشهد إدارة <strong>متوسطة الخليل بن أحمد الفراهيدي</strong> بعيون الجواء بأن الطالب المتطوع:<br/>
+          <strong><span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong><br/>
+          بالصف: <strong><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> &nbsp; قد شارك بفاعلية وإتقان في تنفيذ البرنامج التطوعي المدرسي:<br/>
+          <strong><span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong><br/>
+          بواقع ( <strong><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> ) ساعات تطوعية خلال الفصل الدراسي <strong><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> للعام الدراسي <strong>1448هـ</strong>،<br/>
+          وتُمنح له هذه الشهادة تقديراً لعطائه وروح المبادرة والمسؤولية الاجتماعية، سائلين الله له دوام التوفيق والتميّز.
+        </div>
+      </div>
+
+      <div class="sig-row" style="margin-top:12px;">
+        <div class="sig-card"><div class="sig-role">رائد النشاط / منسق التطوع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+        <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 11: شهادة التطوع (النموذج الثاني — سفير التطوع والنظام المدرسي للفسحة والصلاة) -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_11">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 11</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_11')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    <div class="cert-frame gold-theme">
+      <div class="cover-top" style="border-bottom-color:#0B5D4B;">
+        <div class="cover-org" style="text-align:right;">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+        </div>
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" style="width:125px;height:auto;" />
+      </div>
+
+      <div style="margin:auto 0;">
+        <div style="display:inline-block;background:#9E7A2F;color:#fff;padding:4px 22px;border-radius:999px;font-family:'Noto Kufi Arabic';font-size:11.5px;margin-bottom:8px;">
+          وسام التميز التطوعي والخدمة المدرسية — 1448هـ
+        </div>
+        <h1 class="cert-title" style="color:#8B651E;">شهادة «سفير التطوع والنظام المدرسي»</h1>
+        <div class="cert-sub" style="color:#0B5D4B;">تقديراً للمساهمة المتميزة في تنظيم الفسحة وصلاة الظهر وخدمة المجتمع المدرسي</div>
+        <div class="cert-body">
+          تتقدم إدارة <strong>متوسطة الخليل بن أحمد الفراهيدي</strong> بعيون الجواء بوافر الشكر والتقدير للطالب المبادر:<br/>
+          <strong><span class="smart-field sf-lg" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong><br/>
+          بالصف: <strong><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> &nbsp; لتميّزه اللافت وإسهامه التطوعي الفاعل في مبادرة:<br/>
+          <span class="chk-box inline-chk" title="اضغط للتحديد"></span> فرسان النظام في الفسحة والمقصف &nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> سفراء المصلى وتنظيم صلاة الظهر &nbsp;&nbsp; <span class="chk-box inline-chk" title="اضغط للتحديد"></span> مبادرة: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span><br/>
+          بإجمالي ( <strong><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></strong> ) ساعات تطوعية معتمدة خلال العام الدراسي <strong>1448هـ</strong>،<br/>
+          فجزاه الله خيراً وبارك في جهوده وجعله قدوةً صالحةً لزملائه.
+        </div>
+      </div>
+
+      <div class="sig-row" style="margin-top:12px;">
+        <div class="sig-card"><div class="sig-role">وكيل شؤون الطلاب</div><div class="sig-name">أ. ثاني بن فلاح العنزي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+        <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 12: تقرير حصاد التطوع الطلابي وإطارات الصور التوثيقية -->
+  <div class="page-wrapper" data-page-id="doc_vol_p_12">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 12</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_vol_p_12')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف وخطة التطوع الطلابي المدرسي والشهادات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">التوثيق الختامي</span>
+      <span class="b-title">تقرير حصاد التطوع الطلابي وشواهد تنفيذ المبادرات داخل المدرسة (1448هـ)</span>
+      <span class="b-code">VOL-RPT</span>
+    </div>
+
+    <table class="info-table">
+      <tbody>
+        <tr><th style="width:20%;">إجمالي الطلاب المتطوعين</th><td style="width:30%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> طالباً</td><th style="width:20%;">إجمالي الساعات التطوعية</th><td style="width:30%;"><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> ساعة تطوعية</td></tr>
+        <tr><th>عدد المبادرات المنفذة</th><td><span class="smart-field sf-xs" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> مبادرات داخلية</td><th>الشهادات المسلّمة</th><td><span class="smart-field sf-sm" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> شهادة تطوع</td></tr>
+      </tbody>
+    </table>
+
+    <div class="row-flex" style="margin-bottom:8px;">
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_vol_img_1">
+        <div class="ev-t">شاهد (1): فرسان النظام أثناء تنظيم الفسحة والمقصف</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_vol_img_2">
+        <div class="ev-t">شاهد (2): سفراء المصلى أثناء تنظيم صلاة الظهر</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+    </div>
+
+    <div class="row-flex" style="margin-bottom:8px;">
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_vol_img_3">
+        <div class="ev-t">شاهد (3): مبادرة مدرستي خضراء أو أصدقاء مصادر التعلم</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+      <div class="ev-slot" style="height:56mm;" data-ev-id="doc_vol_img_4">
+        <div class="ev-t">شاهد (4): تكريم الطلاب المتطوعين وتسليم شهادات التطوع</div>
+        <div class="ev-mid">[ مساحة لإدراج صورة الشاهد ]</div>
+      </div>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">رائد النشاط / منسق التطوع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف وخطة التطوع الطلابي المدرسي والشهادات — 1448هـ</span>
+      <span>صفحة (12) — تقرير حصاد التطوع الطلابي والشواهد</span>
+    </div>
+    
+  </section></div></div>
   </main>
 
 
   <div id="dlModal" class="dl-modal-bg no-print" onclick="if(event.target===this) toggleDownloadsModal()">
     <div class="dl-modal">
       <h2><span>📥 تحميل الملفات الجاهزة (PDF و Word)</span><button type="button" class="dl-close" onclick="toggleDownloadsModal()">×</button></h2>
-      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 14 + الموقع)</a>
+      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 18 + الموقع)</a>
       <div class="dl-item"><strong>1. الخطة التشغيلية المتكاملة 1448هـ (15 صفحة)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/01_operational_plan_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/01_operational_plan_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>2. ملف متابعة تنفيذ الخطة وبرمجة المهام</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/02_plan_followup_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/02_plan_followup_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>3. ملف الشواهد والنماذج (12 نموذجاً)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/03_evidence_and_forms_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/03_evidence_and_forms_1448.docx" download>Word</a></span></div>
@@ -12811,6 +14737,8 @@
       <div class="dl-item"><strong>5. سجل التقارير والشواهد المنفّذة ف1</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/05_executed_reports_term1_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/05_executed_reports_term1_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>6. ملف التطوير المهني للمعلمين 1448هـ</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/00_professional_development_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/00_professional_development_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>7. ملف اللجان المدرسية ومحاضر الاجتماعات (8 لجان)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/06_committees_minutes_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/06_committees_minutes_1448.docx" download>Word</a></span></div>
+      <div class="dl-item"><strong>8. ملف الانضباط المدرسي وقواعد السلوك والمواظبة</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/07_school_discipline_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/07_school_discipline_1448.docx" download>Word</a></span></div>
+      <div class="dl-item"><strong>9. ملف وخطة التطوع الطلابي والشهادات (8 مبادرات)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/08_student_volunteering_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/08_student_volunteering_1448.docx" download>Word</a></span></div>
     </div>
   </div>
 
