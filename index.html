@@ -1976,6 +1976,237 @@
       justify-content: space-between;
       font-size: 8.8px;
       color: #57706D; }
+/* === doc_com === */
+#doc_com .page { width: 210mm;
+      height: 297mm;
+      padding: 10mm 12mm 10mm 12mm;
+      position: relative;
+      page-break-after: always;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column; }
+#doc_com .page:last-child { page-break-after: auto; }
+#doc_com /* === COVER === */
+    .cover-page { padding: 0;
+      background: linear-gradient(180deg, #F5FAF8 0%, #FFFFFF 48%, #F2F8F6 100%); }
+#doc_com .cover-frame { margin: 9mm;
+      flex: 1;
+      border: 2.5px solid #0B5D4B;
+      border-radius: 9px;
+      padding: 10mm 14mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #FFFFFF; }
+#doc_com .cover-frame::before { content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid #C8A656;
+      border-radius: 6px;
+      pointer-events: none; }
+#doc_com .cover-top { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 10px; }
+#doc_com .cover-org { line-height: 1.65; }
+#doc_com .cover-org .k { font-family: "Noto Kufi Arabic", sans-serif; font-size: 13px; font-weight: 700; color: #0B5D4B; }
+#doc_com .cover-org .m { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; font-weight: 700; color: #144552; }
+#doc_com .cover-org .d { font-size: 11px; font-weight: 600; color: #2C3F3D; }
+#doc_com .cover-org .s { font-size: 11px; font-weight: 700; color: #0B5D4B; }
+#doc_com .cover-badge { text-align: center;
+      background: #EAF4F1;
+      border: 1.5px solid #0B5D4B;
+      border-radius: 8px;
+      padding: 7px 18px; }
+#doc_com .cover-badge .yr { font-family: "Noto Kufi Arabic", sans-serif; font-size: 15px; font-weight: 800; color: #0B5D4B; }
+#doc_com .cover-badge .tm { font-size: 10.5px; color: #144552; font-weight: 600; }
+#doc_com .cover-center { text-align: center; padding: 8px 10px; }
+#doc_com .cover-logo { width: 180px; height: auto; margin-bottom: 12px; }
+#doc_com .cover-kicker { display: inline-block;
+      background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 20px;
+      border-radius: 999px;
+      margin-bottom: 10px; }
+#doc_com .cover-title { font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #0B5D4B;
+      margin: 0 0 6px 0;
+      line-height: 1.35; }
+#doc_com .cover-sub { font-size: 13.5px;
+      font-weight: 600;
+      color: #144552;
+      margin: 0 0 12px 0; }
+#doc_com .cover-divider { width: 145px;
+      height: 4px;
+      background: linear-gradient(90deg, #0B5D4B, #C8A656, #0B5D4B);
+      margin: 0 auto 12px auto;
+      border-radius: 2px; }
+#doc_com .cover-school { background: #F4F9F7;
+      border: 1.5px solid #B6D4CB;
+      border-radius: 9px;
+      padding: 10px 24px;
+      display: inline-block;
+      min-width: 60%;
+      margin-bottom: 12px; }
+#doc_com .cover-school .sn { font-family: "Noto Kufi Arabic", sans-serif; font-size: 17px; font-weight: 700; color: #0B5D4B; }
+#doc_com .cover-school .sl { font-size: 11.5px; color: #36504D; font-weight: 600; }
+#doc_com .cover-stats { display: flex; justify-content: center; gap: 12px; margin-top: 6px; }
+#doc_com .stat-pill { background: #FFFFFF;
+      border: 1px solid #C8A656;
+      border-radius: 8px;
+      padding: 6px 16px;
+      min-width: 118px;
+      text-align: center; }
+#doc_com .stat-pill .n { font-family: "Noto Kufi Arabic", sans-serif; font-size: 16px; font-weight: 800; color: #0B5D4B; display: block; }
+#doc_com .stat-pill .l { font-size: 10px; color: #4A5E5C; font-weight: 600; }
+#doc_com .cover-bottom { border-top: 1.5px solid #D0E1DC;
+      padding-top: 10px;
+      display: flex;
+      gap: 14px; }
+#doc_com .cover-box { flex: 1;
+      background: #F9FCFB;
+      border: 1px solid #CBE0D9;
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-align: center; }
+#doc_com .cover-box.hi { border-color: #0B5D4B; background: #EEF6F3; }
+#doc_com .cover-box .r { font-size: 10.5px; color: #506A67; font-weight: 600; margin-bottom: 3px; }
+#doc_com .cover-box .v { font-family: "Noto Kufi Arabic", sans-serif; font-size: 14px; font-weight: 700; color: #0B5D4B; }
+#doc_com /* === HEADER === */
+    .doc-header { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #0B5D4B;
+      padding-bottom: 6px;
+      margin-bottom: 7px; }
+#doc_com .hdr-right { width: 39%; line-height: 1.4; }
+#doc_com .hdr-l1 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_com .hdr-l2 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.8px; font-weight: 700; color: #144552; }
+#doc_com .hdr-l3 { font-size: 9.3px; font-weight: 600; color: #314543; }
+#doc_com .hdr-l4 { font-size: 9.3px; font-weight: 700; color: #0B5D4B; }
+#doc_com .hdr-center { width: 22%; display: flex; justify-content: center; align-items: center; }
+#doc_com .hdr-moe-logo { max-height: 40px; max-width: 105px; object-fit: contain; }
+#doc_com .hdr-left { width: 37%;
+      background: #F4F9F7;
+      border: 1px solid #CDE0DA;
+      border-radius: 6px;
+      padding: 4px 9px;
+      line-height: 1.45; }
+#doc_com .hdr-meta { font-size: 9.2px; color: #243736; }
+#doc_com .hdr-meta strong { color: #0B5D4B; }
+#doc_com /* === BANNER === */
+    .banner { display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, #144552 0%, #0B5D4B 100%);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-bottom: 7px; }
+#doc_com .banner.alt { background: linear-gradient(90deg, #0B5D4B 0%, #144552 100%); }
+#doc_com .b-tag { background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 9.8px;
+      font-weight: 700; }
+#doc_com .b-title { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px; font-weight: 700; }
+#doc_com .b-code { font-size: 9.5px; font-weight: 600; color: #F2DFB0; }
+#doc_com /* === TABLES === */
+    table { width: 100%; border-collapse: collapse; }
+#doc_com .grid-table { border: 1.2px solid #0B5D4B; margin-bottom: 7px; }
+#doc_com .grid-table th { background: #0B5D4B;
+      color: #FFFFFF;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 5.5px 5px;
+      border: 1px solid #0B5D4B;
+      text-align: center;
+      vertical-align: middle; }
+#doc_com .grid-table th.sub-th { background: #144552;
+      font-size: 9.2px;
+      padding: 4px 4px;
+      border-color: #2A6370; }
+#doc_com .grid-table td { border: 1px solid #BDD4CD;
+      padding: 5px 6px;
+      font-size: 9.6px;
+      vertical-align: top;
+      line-height: 1.48; }
+#doc_com .grid-table tbody tr:nth-child(even) { background: #F7FBFA; }
+#doc_com .c-center { text-align: center; vertical-align: middle !important; }
+#doc_com .c-mid { vertical-align: middle !important; }
+#doc_com .c-bold { font-weight: 700; color: #144552; }
+#doc_com .c-green { font-weight: 700; color: #0B5D4B; }
+#doc_com .muted { color: #5A6F6D; font-size: 8.8px; }
+#doc_com .ul-cell { margin: 0; padding: 0 14px 0 2px; }
+#doc_com .ul-cell li { margin-bottom: 2px; }
+#doc_com /* === INFO TABLE & BOXES === */
+    .info-table { border: 1px solid #9CBDB4; margin-bottom: 7px; }
+#doc_com .info-table th, #doc_com .info-table td { border: 1px solid #BDD4CD;
+      padding: 5px 8px;
+      font-size: 10px;
+      vertical-align: middle; }
+#doc_com .info-table th { background: #E9F3F0; color: #0B5D4B; font-weight: 700; text-align: right; }
+#doc_com .box { border: 1px solid #C4D9D2;
+      border-radius: 6px;
+      margin-bottom: 7px;
+      overflow: hidden;
+      background: #FFFFFF; }
+#doc_com .box-h { background: #EFF6F4;
+      border-bottom: 1px solid #C4D9D2;
+      color: #0B5D4B;
+      font-family: "Noto Kufi Arabic", sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4.5px 10px; }
+#doc_com .box-b { padding: 6px 10px; font-size: 10px; line-height: 1.55; }
+#doc_com .box-b ul { margin: 0; padding: 0 18px 0 4px; }
+#doc_com .box-b li { margin-bottom: 3px; }
+#doc_com .row-flex { display: flex; gap: 9px; }
+#doc_com .col-1 { flex: 1; }
+#doc_com .col-2 { flex: 2; }
+#doc_com .kpi-pill { display: inline-block;
+      background: #E4F4EE;
+      color: #0B5D4B;
+      border: 1px solid #8EC4B3;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 9.2px;
+      font-weight: 700; }
+#doc_com .chk-box { display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.3px solid #0B5D4B;
+      border-radius: 2px;
+      vertical-align: middle;
+      background: #FFFFFF; }
+#doc_com /* === SIGNATURES & FOOTER === */
+    .sig-row { display: flex; gap: 12px; margin-top: auto; padding-top: 5px; }
+#doc_com .sig-card { flex: 1;
+      border: 1px solid #BDD4CD;
+      border-radius: 6px;
+      background: #FAFCFB;
+      padding: 6px 10px;
+      text-align: center; }
+#doc_com .sig-card.pr { border-color: #0B5D4B; background: #F0F7F5; }
+#doc_com .sig-role { font-family: "Noto Kufi Arabic", sans-serif; font-size: 10px; font-weight: 700; color: #0B5D4B; }
+#doc_com .sig-name { font-family: "Noto Kufi Arabic", sans-serif; font-size: 11px; font-weight: 700; color: #144552; margin: 2px 0; }
+#doc_com .sig-line { font-size: 9.5px; color: #3D5452; }
+#doc_com .page-footer { margin-top: 6px;
+      padding-top: 4px;
+      border-top: 1px solid #C8DDD6;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.6px;
+      color: #57706D; }
 
     /* === وضع الطباعة / حفظ PDF === */
     @media print {
@@ -2067,6 +2298,7 @@
 <button type="button" class="tab-btn " data-doc="doc_kit" data-orient="portrait" data-title="حقيبة المسابقات والبطاقات الطلابية والشهادات (14 صفحة)" onclick="switchDoc('doc_kit')">حقيبة المسابقات</button>
 <button type="button" class="tab-btn " data-doc="doc_rep" data-orient="portrait" data-title="سجل تقارير التنفيذ والشواهد المنفّذة ف1 (10 صفحات)" onclick="switchDoc('doc_rep')">التقارير المنفّذة ف1</button>
 <button type="button" class="tab-btn " data-doc="doc_pd" data-orient="portrait" data-title="ملف التطوير المهني للمعلمين 1448هـ (15 صفحة)" onclick="switchDoc('doc_pd')">التطوير المهني</button>
+<button type="button" class="tab-btn " data-doc="doc_com" data-orient="portrait" data-title="ملف اللجان المدرسية ومحاضر الاجتماعات 1448هـ (18 صفحة)" onclick="switchDoc('doc_com')">اللجان والمحاضر (8)</button>
     </nav>
   </header>
 
@@ -10017,19 +10249,2568 @@
       <span>صفحة (15) — الشواهد والتوثيق</span>
     </div>
   </section></div></div>
+<div id="doc_com" class="doc-pane " data-orient="portrait"><!-- صفحة 1: الغلاف -->
+  <div class="page-wrapper" data-page-id="doc_com_p_1">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 1</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_1')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page cover-page">
+    <div class="cover-frame">
+      <div class="cover-top">
+        <div class="cover-org">
+          <div class="k">المملكة العربية السعودية</div>
+          <div class="m">وزارة التعليم</div>
+          <div class="d">الإدارة العامة للتعليم بمنطقة القصيم</div>
+          <div class="s">عيون الجواء</div>
+        </div>
+        <div class="cover-badge">
+          <div class="yr">1448هـ</div>
+          <div class="tm">الدليل التنظيمي المعتمد</div>
+        </div>
+      </div>
+
+      <div class="cover-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="cover-logo" />
+        <div><span class="cover-kicker">الحوكمة المدرسية والعمل المؤسسي التشاركي</span></div>
+        <h1 class="cover-title">ملف اللجان المدرسية ومحاضر الاجتماعات</h1>
+        <p class="cover-sub">قرارات التشكيل ومهام اللجان المعتمدة ومحاضر الاجتماعات والتوصيات والقرارات</p>
+        <div class="cover-divider"></div>
+        <div class="cover-school">
+          <div class="sn">متوسطة الخليل بن أحمد الفراهيدي</div>
+          <div class="sl">محافظة عيون الجواء — منطقة القصيم</div>
+        </div>
+        <div class="cover-stats">
+          <div class="stat-pill"><span class="n">8</span><span class="l">لجان وفرق معتمدة</span></div>
+          <div class="stat-pill"><span class="n">8</span><span class="l">محاضر اجتماعات جاهزة</span></div>
+          <div class="stat-pill"><span class="n">32</span><span class="l">قراراً وتوصية تنفيذية</span></div>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="cover-box">
+          <div class="r">التوجيه الطلابي والوكلاء</div>
+          <div class="v" style="font-size:11px;">أ. ماجد الزقدي • أ. ثاني العنزي • التوجيه الطلابي</div>
+        </div>
+        <div class="cover-box hi">
+          <div class="r">رئيس اللجان ومدير المدرسة</div>
+          <div class="v">أ. خالد فضي الرشيدي</div>
+        </div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- صفحة 2: القرار الإداري وفهرس اللجان -->
+  <div class="page-wrapper" data-page-id="doc_com_p_2">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 2</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_2')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+    
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+    <div class="banner">
+      <span class="b-tag">القرار الإداري الشامل</span>
+      <span class="b-title">قرار تشكيل اللجان والفرق المدرسية المعتمدة للعام الدراسي 1448هـ</span>
+      <span class="b-code">DEC-1448-ALL</span>
+    </div>
+
+    <div class="box">
+      <div class="box-h">نص القرار الإداري المعتمد</div>
+      <div class="box-b" style="line-height:1.85;">
+        إن مدير <strong>متوسطة الخليل بن أحمد الفراهيدي</strong> بعيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)، وبناءً على الصلاحيات الممنوحة له وفق <strong>الدليل التنظيمي لمدارس التعليم العام الصادر عن وزارة التعليم</strong>، وتحقيقاً لمستهدفات الخطة التشغيلية للمدرسة للعام الدراسي <strong>1448هـ</strong>، يُقرّر ما يلي:<br/>
+        <strong>أولاً:</strong> تشكيل اللجان والفرق المدرسية الثمانية الموضحة في الجدول أدناه، وتكليف أعضائها بأداء المهام المسندة إليهم وفق الصفحات التفصيلية المرفقة.<br/>
+        <strong>ثانياً:</strong> تُعقد اجتماعات كل لجنة وفق دوريتها المعتمدة، وتُوثّق جميع محاضرها وقراراتها وتوصياتها في هذا السجل ويُعمل به من تاريخ <strong>10 / 03 / 1448هـ</strong>.
+      </div>
+    </div>
+
+    <table class="grid-table">
+      <thead>
+        <tr>
+          <th style="width:5%;">م</th>
+          <th style="width:32%;">مسمى اللجنة / الفريق</th>
+          <th style="width:13%;">رقم القرار</th>
+          <th style="width:18%;">دورية الاجتماع</th>
+          <th style="width:20%;">تاريخ الاجتماع الأول</th>
+          <th style="width:12%;">الصفحات</th>
+        </tr>
+      </thead>
+      <tbody><tr><td class='c-center c-bold'>1</td><td class='c-green'>اللجنة الإدارية المدرسية</td><td class='c-center'>1448/ل/01</td><td class='c-center'>شهرياً (وعند الحاجة)</td><td class='c-center'>الثلاثاء 12 / 03 / 1448هـ</td><td class='c-center'>ص 3 – 4</td></tr><tr><td class='c-center c-bold'>2</td><td class='c-green'>لجنة التوجيه الطلابي</td><td class='c-center'>1448/ل/02</td><td class='c-center'>شهرياً (وبصفة عاجلة للحالات الطارئة)</td><td class='c-center'>الأحد 17 / 03 / 1448هـ</td><td class='c-center'>ص 5 – 6</td></tr><tr><td class='c-center c-bold'>3</td><td class='c-green'>لجنة التحصيل الدراسي والاختبارات (ونافس)</td><td class='c-center'>1448/ل/03</td><td class='c-center'>مرتين في الفصل (وعند صدور النتائج)</td><td class='c-center'>الأحد 24 / 03 / 1448هـ</td><td class='c-center'>ص 7 – 8</td></tr><tr><td class='c-center c-bold'>4</td><td class='c-green'>لجنة التميز والجودة المدرسية</td><td class='c-center'>1448/ل/04</td><td class='c-center'>شهرياً</td><td class='c-center'>الأحد 02 / 04 / 1448هـ</td><td class='c-center'>ص 9 – 10</td></tr><tr><td class='c-center c-bold'>5</td><td class='c-green'>لجنة النشاط الطلابي والمناسبات الوطنية</td><td class='c-center'>1448/ل/05</td><td class='c-center'>مرتين في الفصل (وقبل كل مناسبة وطنية)</td><td class='c-center'>الإثنين 18 / 03 / 1448هـ</td><td class='c-center'>ص 11 – 12</td></tr><tr><td class='c-center c-bold'>6</td><td class='c-green'>فريق الصندوق المدرسي والمقصف</td><td class='c-center'>1448/ل/06</td><td class='c-center'>شهرياً</td><td class='c-center'>الثلاثاء 19 / 03 / 1448هـ</td><td class='c-center'>ص 13 – 14</td></tr><tr><td class='c-center c-bold'>7</td><td class='c-green'>فريق الأمن والسلامة والمرافق المدرسية</td><td class='c-center'>1448/ل/07</td><td class='c-center'>شهرياً (ومع كل تجربة إخلاء)</td><td class='c-center'>الأربعاء 20 / 03 / 1448هـ</td><td class='c-center'>ص 15 – 16</td></tr><tr><td class='c-center c-bold'>8</td><td class='c-green'>فريق عمل التربية الخاصة (برنامج التربية الفكرية)</td><td class='c-center'>1448/ل/08</td><td class='c-center'>مرتين في الفصل (وعند إعداد وتقويم الخطط الفردية)</td><td class='c-center'>الثلاثاء 26 / 03 / 1448هـ</td><td class='c-center'>ص 17 – 18</td></tr></tbody>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-card"><div class="sig-role">وكيل المدرسة</div><div class="sig-name">أ. ماجد بن محمد الزقدي</div><div class="sig-line">التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+      <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+    </div>
+    
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (2) — القرار الإداري وفهرس اللجان المدرسية</span>
+    </div>
+    
+  </section></div>
+
+  
+        <div class="page-wrapper" data-page-id="doc_com_p_3">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 3</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_3')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (1) — التشكيل والمهام</span>
+            <span class="b-title">اللجنة الإدارية المدرسية</span>
+            <span class="b-code">COM-1448-01</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">اللجنة الإدارية المدرسية</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/01 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>شهرياً (وعند الحاجة)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مكتب الإدارة / مصادر التعلم</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات اللجنة الإدارية المدرسية (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>مناقشة وإقرار الخطة التشغيلية للمدرسة للعام الدراسي 1448هـ ومتابعة تنفيذ برامجها ومؤشراتها.</li><li>متابعة سير العملية التعليمية والانضباط المدرسي ومعالجة التحديات اليومية والطارئة.</li><li>مناقشة تقارير التحصيل الدراسي ونواتج التعلم (بما فيها اختبارات نافس) وإقرار التوصيات التحسينية.</li><li>توزيع المهام والمسؤوليات والإشراف اليومي والمناوبة وتنظيم السجلات المدرسية.</li><li>إقرار أوجه الصرف والميزانية التشغيلية ومتابعة احتياجات المبنى والمرافق والتجهيزات.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل المعلمين</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مساعد إداري (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (3) — تشكيل ومهام: اللجنة الإدارية المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_4">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 4</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_4')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (1)</span>
+            <span class="b-title">محضر الاجتماع الأول — اللجنة الإدارية المدرسية (1448هـ)</span>
+            <span class="b-code">COM-1448-01-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الثلاثاء 12 / 03 / 1448هـ (25 / 08 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 09:00 صباحاً حتى 10:15 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مكتب الإدارة / مصادر التعلم</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>اعتماد الخطة التشغيلية للمدرسة للعام الدراسي 1448هـ (نظام الفصلين) وتوزيع الأدوار.</li><li>مراجعة جاهزية الفصول والمرافق ومصادر التعلم وتوزيع الجداول والأنصبة.</li><li>مناقشة آليات متابعة الانضباط المدرسي والغياب والتأخر الصباحي عبر نظام نور.</li><li>اعتماد خطة التطوير المهني الداخلي للمعلمين وتفعيل مجتمعات التعلم المهنية.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>اعتماد الخطة التشغيلية للعام الدراسي 1448هـ وتعميم مهام الأهداف الأربعة على اللجان المختصة.</td>
+              <td class="c-center c-green">مدير المدرسة والوكلاء</td>
+              <td class="c-center">الأسبوع 1</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>تفعيل المتابعة اليومية للغياب والتأخر الصباحي وإشعار أولياء الأمور فورياً عبر نظام نور.</td>
+              <td class="c-center c-green">وكيل شؤون الطلاب والتوجيه الطلابي</td>
+              <td class="c-center">يومي ومستمر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>جدولة برامج التطوير المهني الداخلية في مصادر التعلم وتبادل الزيارات الصفية بين المعلمين.</td>
+              <td class="c-center c-green">الإدارة ومعلمو المواد</td>
+              <td class="c-center">طوال الفصل الأول</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>رفع الاحتياجات العاجلة للصيانة والتجهيزات ومتابعة استكمال تجهيز المعامل والفصول.</td>
+              <td class="c-center c-green">وكيل المدرسة والإدارة</td>
+              <td class="c-center">الأسبوع 2</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل المعلمين</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مساعد إداري (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (4) — محضر اجتماع: اللجنة الإدارية المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_5">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 5</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_5')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (2) — التشكيل والمهام</span>
+            <span class="b-title">لجنة التوجيه الطلابي</span>
+            <span class="b-code">COM-1448-02</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">لجنة التوجيه الطلابي</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/02 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>شهرياً (وبصفة عاجلة للحالات الطارئة)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مكتب التوجيه الطلابي / مصادر التعلم</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات لجنة التوجيه الطلابي (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>إعداد ومتابعة الخطة السنوية لبرامج التوجيه الطلابي الوقائية والنمائية والعلاجية.</li><li>حصر ورعاية الطلاب المتفوقين دراسياً وتكريمهم وتدشين لوحة الشرف (يوم التميز).</li><li>حصر ومتابعة الحالات الصحية والمرضية والطلاب المحتاجين بسرية تامة وتقديم الدعم اللازم لهم.</li><li>دراسة الحالات السلوكية والمواظبة وتطبيق قواعد السلوك والمواظبة المعتمدة بمهنية وتربوية.</li><li>تعزيز التواصل والشراكة مع أولياء الأمور عبر مبادرة «شريك النجاح» ومجلس أولياء الأمور الإلكتروني.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">الموجه الطلابي (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">الموجه الطلابي (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط / ولي أمر (عند الحاجة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (5) — تشكيل ومهام: لجنة التوجيه الطلابي</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_6">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 6</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_6')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (2)</span>
+            <span class="b-title">محضر الاجتماع الأول — لجنة التوجيه الطلابي (1448هـ)</span>
+            <span class="b-code">COM-1448-02-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الأحد 17 / 03 / 1448هـ (30 / 08 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 09:30 صباحاً حتى 10:45 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مكتب التوجيه الطلابي / مصادر التعلم</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>اعتماد خطة برامج التوجيه الطلابي للفصل الدراسي الأول 1448هـ.</li><li>آلية حصر الطلاب المتفوقين وتجهيز حفل التكريم ولوحة الشرف في الأسبوع الثالث.</li><li>تحديث السجل السري للحالات الصحية والمرضية وحصر الطلاب المحتاجين للحقيبة والإفطار المجاني.</li><li>مناقشة آلية متابعة الطلاب المتعثرين دراسياً والتنسيق مع أولياء أمورهم.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>استخراج كشوف المتفوقين من نظام نور وتنفيذ تكريمهم ولوحة الشرف في الإذاعة الصباحية.</td>
+              <td class="c-center c-green">التوجيه الطلابي والوكيل</td>
+              <td class="c-center">الأسبوع 3</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>توزيع بطاقة الإفصاح الصحي السرية واستكمال سجل الحالات المرضية والتنسيق مع الوحدة الصحية.</td>
+              <td class="c-center c-green">التوجيه الطلابي والمشرف الصحي</td>
+              <td class="c-center">الأسبوع 4</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>تجهيز الحقائب المدرسية وتفعيل قسائم الإفطار المجاني السرية بالتنسيق مع المقصف والجمعية الخيرية.</td>
+              <td class="c-center c-green">التوجيه الطلابي ورائد النشاط</td>
+              <td class="c-center">فوري ومستمر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>إعداد خطة متابعة للطلاب ذوي التحصيل المتدني وعقد لقاءات فردية مع أولياء أمورهم.</td>
+              <td class="c-center c-green">التوجيه الطلابي ومعلمو المواد</td>
+              <td class="c-center">بعد اختبارات المنتصف</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">الموجه الطلابي (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">الموجه الطلابي (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط / ولي أمر (عند الحاجة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (6) — محضر اجتماع: لجنة التوجيه الطلابي</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_7">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 7</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_7')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (3) — التشكيل والمهام</span>
+            <span class="b-title">لجنة التحصيل الدراسي والاختبارات (ونافس)</span>
+            <span class="b-code">COM-1448-03</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">لجنة التحصيل الدراسي والاختبارات (ونافس)</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/03 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>مرتين في الفصل (وعند صدور النتائج)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مصادر التعلم</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات لجنة التحصيل الدراسي والاختبارات (ونافس) (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>تحليل نتائج الاختبارات التشخيصية والفترية والفصلية وتحديد فجوات التعلم بدقة.</li><li>الإشراف على برنامج «التعليم للجميع بفاعلية» (الخطط العلاجية ودروس التقوية في مصادر التعلم).</li><li>قيادة خطة التهيئة للاختبارات الوطنية (نافس) لطلاب الصف الثالث المتوسط وتنفيذ الاختبارات المحاكية.</li><li>متابعة البرامج المهارية (الإلقاء المميز في لغتي، جدول الضرب في الرياضيات، التجارب العلمية في العلوم).</li><li>مراجعة جودة بناء الاختبارات ومطابقتها لجدول المواصفات ومهارات التفكير العليا.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة للشؤون التعليمية (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق اختبارات نافس (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي اللغة العربية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي الرياضيات</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي العلوم</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم مصادر التعلم / التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (7) — تشكيل ومهام: لجنة التحصيل الدراسي والاختبارات (ونافس)</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_8">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 8</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_8')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (3)</span>
+            <span class="b-title">محضر الاجتماع الأول — لجنة التحصيل الدراسي والاختبارات (ونافس) (1448هـ)</span>
+            <span class="b-code">COM-1448-03-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الأحد 24 / 03 / 1448هـ (06 / 09 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 10:00 صباحاً حتى 11:15 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مصادر التعلم</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>مراجعة نتائج الاختبارات التشخيصية مطلع الفصل الدراسي الأول وتحديد خط الأساس.</li><li>إقرار خطة الاختبارات التجريبية المحاكية لاختبارات نافس خلال الأسابيع (9 – 12) لثالث متوسط.</li><li>توزيع جدول مسابقات المهارات الأساسية (الإلقاء المميز س5، جدول الضرب س6، التجارب س7).</li><li>اعتماد نموذج الخطة العلاجية الموحّد ودروس التقوية في مصادر التعلم للطلاب المتعثرين.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>تطبيق اختبار قبلي تشخيصي لطلاب الثالث المتوسط وإعداد 4 اختبارات تجريبية محاكية لنافس.</td>
+              <td class="c-center c-green">لجنة نافس ومعلمو لغتي والرياضيات والعلوم</td>
+              <td class="c-center">الأسابيع 9 – 12</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>إطلاق برنامج الإلقاء المميز (س5)، وفقرة جدول الضرب اليومية (س6)، ومسابقات التجارب العلمية (س7).</td>
+              <td class="c-center c-green">معلمو المواد ورائد النشاط</td>
+              <td class="c-center">الأسابيع 5 – 7</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>تفعيل دروس التقوية والخطط العلاجية الفردية في مصادر التعلم فور صدور نتائج منتصف الفصل.</td>
+              <td class="c-center c-green">معلمو المواد ومعلم مصادر التعلم</td>
+              <td class="c-center">بعد المنتصف ومستمر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>رفع تقرير تحليل نتائج دوري لمدير المدرسة لقياس تحقق مستهدف التحسّن (50% فأكثر للمتعثرين و+10% لنافس).</td>
+              <td class="c-center c-green">مقرر اللجنة والوكيل</td>
+              <td class="c-center">نهاية كل فترة</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة للشؤون التعليمية (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق اختبارات نافس (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي اللغة العربية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي الرياضيات</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل معلمي العلوم</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم مصادر التعلم / التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (8) — محضر اجتماع: لجنة التحصيل الدراسي والاختبارات (ونافس)</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_9">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 9</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_9')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (4) — التشكيل والمهام</span>
+            <span class="b-title">لجنة التميز والجودة المدرسية</span>
+            <span class="b-code">COM-1448-04</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">لجنة التميز والجودة المدرسية</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/04 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>شهرياً</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مصادر التعلم / قاعة الاجتماعات</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات لجنة التميز والجودة المدرسية (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>نشر ثقافة الجودة والتميز المؤسسي ومتابعة تطبيق معايير التقويم الذاتي المدرسي.</li><li>متابعة مؤشرات أداء الخطة التشغيلية وتوثيق الشواهد والنماذج لجميع الأهداف الأربعة.</li><li>قيادة مبادرات تحسين تجربة المستفيدين («صوتك مسموع»، «شريك النجاح»، «بيئة داعمة للمعلم عبر الدعم الموحد»).</li><li>تحليل نتائج استبانات رضا الطلاب وأولياء الأمور والمعلمين ورفع التوصيات التحسينية للإدارة.</li><li>دعم وترشيح المتميزين من المعلمين والطلاب للمسابقات وجوائز التميز التعليمية.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق الجودة والتميز (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم متميز (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم متميز (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">إداري (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (9) — تشكيل ومهام: لجنة التميز والجودة المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_10">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 10</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_10')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (4)</span>
+            <span class="b-title">محضر الاجتماع الأول — لجنة التميز والجودة المدرسية (1448هـ)</span>
+            <span class="b-code">COM-1448-04-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الأحد 02 / 04 / 1448هـ (13 / 09 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 09:30 صباحاً حتى 10:45 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مصادر التعلم / قاعة الاجتماعات</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>استعراض بطاقة متابعة مؤشرات الخطة التشغيلية وربط كل برنامج بشاهده التوثيقي.</li><li>إقرار استبانات قياس الرضا الدورية للمستفيدين وموعد تطبيقها في الأسبوع التاسع.</li><li>آلية تشغيل قناة «الدعم الموحد للمعلم» وإصدار التقرير الشهري لعدد الطلبات ونسبة الحل.</li><li>تحديد معايير التميز الداخلي لتكريم المعلمين والطلاب المبدعين خلال الفصل الدراسي.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>اعتماد ملف الشواهد والنماذج الموحد (12 نموذجاً) وتوثيق كل برنامج فور انتهائه.</td>
+              <td class="c-center c-green">مقرر لجنة التميز ومنفذو البرامج</td>
+              <td class="c-center">مستمر طوال العام</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>تطبيق استبانات «صوتك مسموع» و«شريك النجاح» ورضا المعلمين في الأسبوع التاسع وتحليلها.</td>
+              <td class="c-center c-green">لجنة التميز والإدارة</td>
+              <td class="c-center">الأسبوع 9</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>إصدار تقرير شهري لطلبات الدعم الموحد للمعلمين لضمان سرعة المعالجة وتحقيق رضا 80% فأكثر.</td>
+              <td class="c-center c-green">الهيئة الإدارية ولجنة التميز</td>
+              <td class="c-center">نهاية كل شهر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>المشاركة في تحكيم مسابقات الإلقاء المميز وجدول الضرب والتجارب العلمية وتكريم الفائزين.</td>
+              <td class="c-center c-green">لجنة التميز ومعلمو المواد</td>
+              <td class="c-center">الأسابيع 5 – 7</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق الجودة والتميز (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم متميز (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم متميز (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">إداري (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (10) — محضر اجتماع: لجنة التميز والجودة المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_11">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 11</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_11')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (5) — التشكيل والمهام</span>
+            <span class="b-title">لجنة النشاط الطلابي والمناسبات الوطنية</span>
+            <span class="b-code">COM-1448-05</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">لجنة النشاط الطلابي والمناسبات الوطنية</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/05 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>مرتين في الفصل (وقبل كل مناسبة وطنية)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مصادر التعلم / مقر النشاط</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات لجنة النشاط الطلابي والمناسبات الوطنية (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>تخطيط وتنفيذ الاحتفاء بجميع المناسبات الوطنية (اليوم الوطني 96، البيعة، التأسيس، يوم العلم، السعودية الخضراء).</li><li>الإشراف على برنامج الإذاعة الصباحية اليومية وتفعيل الحائط الإلكتروني المدرسي لمشاركات الطلاب.</li><li>تنظيم الأنشطة الطلابية والمسابقات الثقافية والرياضية والفنية والرحلات التثقيفية.</li><li>تنظيم الرحلة التاريخية إلى قرية عيون الجواء التراثية واستكمال موافقات أولياء الأمور.</li><li>تفعيل المناسبات التربوية العالمية (اليوم العالمي للمعلم ويوم اللغة العربية العالمي).</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مشرف الإذاعة المدرسية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم التربية البدنية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم التربية الفنية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (11) — تشكيل ومهام: لجنة النشاط الطلابي والمناسبات الوطنية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_12">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 12</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_12')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (5)</span>
+            <span class="b-title">محضر الاجتماع الأول — لجنة النشاط الطلابي والمناسبات الوطنية (1448هـ)</span>
+            <span class="b-code">COM-1448-05-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الإثنين 18 / 03 / 1448هـ (31 / 08 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 10:15 صباحاً حتى 11:15 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مصادر التعلم / مقر النشاط</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>الترتيبات التنفيذية للاحتفاء بذكرى البيعة واليوم الوطني السعودي 96 («عزّنا بطبعنا») في الأسبوع الخامس.</li><li>توزيع جدول الإذاعة الصباحية على الفصول وتجهيز الحائط الإلكتروني المدرسي.</li><li>التنسيق لتفعيل اليوم العالمي للمعلم (24/04/1448هـ) ويوم اللغة العربية العالمي (الأسبوع 17).</li><li>التخطيط المبدئي لفعاليات الفصل الثاني والرحلة التراثية لقرية عيون الجواء التراثية.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>تشكيل فرق العمل الإذاعية والفنية وإطلاق المسابقة الوطنية الثقافية لليوم الوطني 96 وذكرى البيعة.</td>
+              <td class="c-center c-green">رائد النشاط ومشرف الإذاعة</td>
+              <td class="c-center">الأسبوع 5</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>إطلاق الحائط الإلكتروني المدرسي لتوثيق مشاركات الطلاب وتحقيق تفاعل 90% فأكثر.</td>
+              <td class="c-center c-green">رائد النشاط ومعلم الحاسب</td>
+              <td class="c-center">الأسبوع 4 – 5</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>إعداد برنامج تكريم المعلمين وبطاقات «رسالة شكر لمعلمي» بمناسبة اليوم العالمي للمعلم.</td>
+              <td class="c-center c-green">رائد النشاط والإدارة</td>
+              <td class="c-center">24 / 04 / 1448هـ</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>تجهيز نماذج موافقات أولياء الأمور وتنسيق موعد الرحلة التاريخية لقرية عيون الجواء التراثية.</td>
+              <td class="c-center c-green">رائد النشاط والوكيل</td>
+              <td class="c-center">الفصل الثاني</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل شؤون الطلاب (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">رائد النشاط (مقرر اللجنة)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مشرف الإذاعة المدرسية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم التربية البدنية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم التربية الفنية</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (12) — محضر اجتماع: لجنة النشاط الطلابي والمناسبات الوطنية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_13">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 13</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_13')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (6) — التشكيل والمهام</span>
+            <span class="b-title">فريق الصندوق المدرسي والمقصف</span>
+            <span class="b-code">COM-1448-06</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">فريق الصندوق المدرسي والمقصف</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/06 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>شهرياً</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مكتب الإدارة</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات فريق الصندوق المدرسي والمقصف (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>إدارة إيرادات ومصروفات الصندوق المدرسي والميزانية التشغيلية وفق اللوائح المالية المعتمدة.</li><li>مراجعة حسابات الصندوق وإعداد التقارير المالية الشهرية والفصلية وتوثيق فواتير الصرف.</li><li>متابعة اشتراطات المقصف المدرسي الصحية وجودة الأغذية والالتزام بقائمة الأغذية المسموحة.</li><li>تخصيص وتنفيذ دعم وجبات الإفطار المجانية السرية للطلاب المحتاجين بالتنسيق مع التوجيه الطلابي.</li><li>تأمين الجوائز والحوافز للطلاب المتفوقين والمشاركين في المسابقات والأنشطة المدرسية.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">أمين الصندوق المدرسي (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مشرف المقصف المدرسي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">إداري (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (13) — تشكيل ومهام: فريق الصندوق المدرسي والمقصف</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_14">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 14</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_14')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (6)</span>
+            <span class="b-title">محضر الاجتماع الأول — فريق الصندوق المدرسي والمقصف (1448هـ)</span>
+            <span class="b-code">COM-1448-06-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الثلاثاء 19 / 03 / 1448هـ (01 / 09 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 09:00 صباحاً حتى 10:00 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مكتب الإدارة</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>مراجعة الرصيد الافتتاحي للصندوق المدرسي وتحديد أولويات الصرف للفصل الدراسي الأول 1448هـ.</li><li>التأكد من جاهزية المقصف المدرسي والالتزام التام بالاشتراطات الصحية والأسعار المعتمدة.</li><li>اعتماد آلية صرف قسائم الإفطار المدرسي المجاني للطلاب المحتاجين بسرية كاملة.</li><li>تخصيص بند لحوافز وجوائز المتفوقين ومسابقات المهارات الأساسية واليوم الوطني.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>اعتماد الفحص اليومي للمقصف المدرسي وتوثيق الملاحظات الصحية والنظافة في السجل اليومي.</td>
+              <td class="c-center c-green">مشرف المقصف والوكيل</td>
+              <td class="c-center">يومي ومستمر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>صرف قسائم إفطار مجاني شهرية للطلاب المسجلين لدى التوجيه الطلابي مع حفظ السرية التامة.</td>
+              <td class="c-center c-green">أمين الصندوق والتوجيه الطلابي</td>
+              <td class="c-center">بداية كل شهر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>إعداد التقرير المالي الشهري ومراجعة إيرادات المقصف ومستندات الصرف واعتمادها من المدير.</td>
+              <td class="c-center c-green">أمين الصندوق ومدير المدرسة</td>
+              <td class="c-center">نهاية كل شهر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>توفير جوائز وشهادات لوحة الشرف ومسابقات لغتي والرياضيات والعلوم من مخصصات الأنشطة.</td>
+              <td class="c-center c-green">أمين الصندوق ورائد النشاط</td>
+              <td class="c-center">حسب جدول البرامج</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">أمين الصندوق المدرسي (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مشرف المقصف المدرسي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">إداري (عضو)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (14) — محضر اجتماع: فريق الصندوق المدرسي والمقصف</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_15">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 15</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_15')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (7) — التشكيل والمهام</span>
+            <span class="b-title">فريق الأمن والسلامة والمرافق المدرسية</span>
+            <span class="b-code">COM-1448-07</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">فريق الأمن والسلامة والمرافق المدرسية</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/07 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>شهرياً (ومع كل تجربة إخلاء)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مصادر التعلم / جولة ميدانية بالمبنى</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات فريق الأمن والسلامة والمرافق المدرسية (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>تفقد سلامة المبنى المدرسي ومخارجه وتجهيزات الإطفاء والإنذار والتمديدات الكهربائية والمائية.</li><li>إعداد وتنفيذ خطط الإخلاء الفرضي وتدريب الطلاب والمنسوبين على التصرف الآمن عند الطوارئ.</li><li>متابعة اشتراطات السلامة داخل معمل العلوم والمختبر وتجهيز حقيبة الإسعافات الأولية.</li><li>التنسيق مع الوحدة الصحية المدرسية لمتابعة الحالات المرضية والطارئة وسلامة مياه الشرب.</li><li>الإشراف على تنظيم دخول وانصراف الطلاب والوقوف على احتياجات الصيانة الدورية والنظافة.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق الأمن والسلامة (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">المشرف الصحي بالمدرسة</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">محضر المختبر</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مسؤول الصيانة / الحارس</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (15) — تشكيل ومهام: فريق الأمن والسلامة والمرافق المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_16">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 16</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_16')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (7)</span>
+            <span class="b-title">محضر الاجتماع الأول — فريق الأمن والسلامة والمرافق المدرسية (1448هـ)</span>
+            <span class="b-code">COM-1448-07-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الأربعاء 20 / 03 / 1448هـ (02 / 09 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 09:30 صباحاً حتى 10:30 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مصادر التعلم / جولة ميدانية بالمبنى</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>استعراض تقرير الجاهزية والسلامة الشاملة للمبنى المدرسي (20 غرفة، 9 فصول، المعمل، المختبر، الفناء).</li><li>جدولة تنفيذ تجربتَي الإخلاء الفرضي خلال الفصل الدراسي الأول وتوزيع نقاط التجمع.</li><li>مراجعة صلاحية طفايات الحريق وحقيبة الإسعافات الأولية وإجراءات السلامة في معمل العلوم.</li><li>التنسيق مع المشرف الصحي والتوجيه الطلابي حول خطة الاستجابة السريعة للحالات الصحية الطارئة.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>إجراء فحص شامل لطفايات الحريق ومخارج الطوارئ وخزانات المياه وتوثيق التقرير الشهري.</td>
+              <td class="c-center c-green">منسق الأمن والسلامة والوكيل</td>
+              <td class="c-center">الأسبوع 3 وشهرياً</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>تنفيذ تجربة إخلاء فرضي تدريبية للطلاب والمنسوبين وقياس زمن الإخلاء وتوثيقها بالصور.</td>
+              <td class="c-center c-green">فريق الأمن والسلامة</td>
+              <td class="c-center">الأسبوع 6</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>تحديث حقيبة الإسعافات الأولية والتأكد من تطبيق قواعد السلامة في مسابقات التجارب العلمية.</td>
+              <td class="c-center c-green">المشرف الصحي ومحضر المختبر</td>
+              <td class="c-center">قبل الأسبوع 7</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>التأكيد اليومي على الحارس والمناوبين بتأمين انصراف الطلاب وإغلاق الكهرباء والمياه بعد الدوام.</td>
+              <td class="c-center c-green">الإدارة والمناوبون والحارس</td>
+              <td class="c-center">يومي ومستمر</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق الأمن والسلامة (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">المشرف الصحي بالمدرسة</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">محضر المختبر</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">مسؤول الصيانة / الحارس</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (16) — محضر اجتماع: فريق الأمن والسلامة والمرافق المدرسية</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_17">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 17</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_17')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner">
+            <span class="b-tag">لجنة رقم (8) — التشكيل والمهام</span>
+            <span class="b-title">فريق عمل التربية الخاصة (برنامج التربية الفكرية)</span>
+            <span class="b-code">COM-1448-08</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:18%;">مسمى اللجنة</th><td style="width:34%;" class="c-green">فريق عمل التربية الخاصة (برنامج التربية الفكرية)</td>
+                <th style="width:18%;">رقم وتاريخ القرار</th><td style="width:30%;">1448/ل/08 — 10 / 03 / 1448هـ</td>
+              </tr>
+              <tr>
+                <th>رئيس اللجنة</th><td class="c-bold">أ. خالد فضي الرشيدي</td>
+                <th>دورية الاجتماعات</th><td>مرتين في الفصل (وعند إعداد وتقويم الخطط الفردية)</td>
+              </tr>
+              <tr>
+                <th>مقر الاجتماعات</th><td>مصادر التعلم / جناح التربية الفكرية</td>
+                <th>العام الدراسي</th><td>1448هـ (نظام الفصلين)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: مهام ومسؤوليات فريق عمل التربية الخاصة (برنامج التربية الفكرية) (وفق الدليل التنظيمي لمدارس التعليم العام)</div>
+            <div class="box-b"><ul><li>حصر وتقييم احتياجات طلاب برنامج التربية الفكرية المدمجين بالمدرسة مطلع العام الدراسي.</li><li>إعداد وتنفيذ وتقويم الخطط التربوية الفردية (IEP) لكل طالب وفق قدراته ومستوى أدائه.</li><li>تفعيل الدمج التربوي والاجتماعي للطلاب في الإذاعة والأنشطة والمناسبات الوطنية والرياضية.</li><li>توفير الوسائل التعليمية المكيفة وتهيئة البيئة الصفية الملائمة لطلاب التربية الفكرية.</li><li>التواصل المستمر مع أسر الطلاب لتوحيد أساليب التدريب والمتابعة بين المدرسة والمنزل.</li></ul></div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثانياً: تشكيل أعضاء اللجنة للعام الدراسي 1448هـ (يُعبّأ بالأسماء بالتعديل المباشر)</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:31%;">اسم العضو</th>
+                    <th style="width:20%;">العمل / التخصص</th>
+                    <th style="width:26%;">الصفة في اللجنة</th>
+                    <th style="width:17%;">التوقيع بالعلم</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:9.2mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center">مدير المدرسة</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق التربية الفكرية (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم تربية فكرية (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم تربية فكرية (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:9.2mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ولي أمر طالب (عند الحاجة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر اللجنة</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد مدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (17) — تشكيل ومهام: فريق عمل التربية الخاصة (برنامج التربية الفكرية)</span>
+    </div>
+    
+        </section></div>
+        
+        <div class="page-wrapper" data-page-id="doc_com_p_18">  <div class="page-tools no-print">    <span class="pg-badge">صفحة 18</span>    <button type="button" class="pg-btn" onclick="printSinglePage('doc_com_p_18')">🖨️ طباعة / PDF لهذه الصفحة فقط</button>  </div>  <section class="page">
+          
+    <div class="doc-header">
+      <div class="hdr-right">
+        <div class="hdr-l1">المملكة العربية السعودية</div>
+        <div class="hdr-l2">وزارة التعليم</div>
+        <div class="hdr-l3">الإدارة العامة للتعليم بمنطقة القصيم</div>
+        <div class="hdr-l4">عيون الجواء — متوسطة الخليل بن أحمد الفراهيدي</div>
+      </div>
+      <div class="hdr-center">
+        <img data-moe-logo="1" src="" alt="شعار وزارة التعليم" class="hdr-moe-logo" />
+      </div>
+      <div class="hdr-left">
+        <div class="hdr-meta"><strong>الوثيقة:</strong> ملف اللجان المدرسية ومحاضر الاجتماعات</div>
+        <div class="hdr-meta"><strong>العام الدراسي:</strong> 1448هـ (نظام الفصلين)</div>
+        <div class="hdr-meta"><strong>مدير المدرسة:</strong> أ. خالد فضي الرشيدي</div>
+      </div>
+    </div>
+    
+          <div class="banner alt">
+            <span class="b-tag">محضر اجتماع — لجنة (8)</span>
+            <span class="b-title">محضر الاجتماع الأول — فريق عمل التربية الخاصة (برنامج التربية الفكرية) (1448هـ)</span>
+            <span class="b-code">COM-1448-08-M1</span>
+          </div>
+
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th style="width:16%;">رقم الاجتماع</th><td style="width:34%;" class="c-bold">الاجتماع الأول — الفصل الدراسي الأول 1448هـ</td>
+                <th style="width:16%;">تاريخ الاجتماع</th><td style="width:34%;">الثلاثاء 26 / 03 / 1448هـ (08 / 09 / 2026م)</td>
+              </tr>
+              <tr>
+                <th>وقت الاجتماع</th><td>من 10:00 صباحاً حتى 11:15 صباحاً</td>
+                <th>مكان الاجتماع</th><td>مصادر التعلم / جناح التربية الفكرية</td>
+              </tr>
+              <tr>
+                <th>رئيس الاجتماع</th><td class="c-green">أ. خالد فضي الرشيدي</td>
+                <th>مقرر الاجتماع</th><td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="box">
+            <div class="box-h">أولاً: جدول أعمال الاجتماع</div>
+            <div class="box-b"><ul><li>مراجعة قوائم طلاب برنامج التربية الفكرية وتوزيع الفصول والأنصبة على معلمي التخصص (6 معلمين).</li><li>جدول إعداد واعتماد الخطط التربوية الفردية (IEP) للفصل الدراسي الأول 1448هـ.</li><li>تفعيل مشاركة طلاب التربية الفكرية في الأنشطة المدرسية واليوم الوطني 96 والرحلات التراثية.</li><li>حصر احتياجات البرنامج من الوسائل التعليمية المكيفة والتجهيزات المساندة والتنسيق مع الأسر.</li></ul></div>
+          </div>
+
+          <div class="box">
+            <div class="box-h">ثانياً: التوصيات والقرارات المعتمدة في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:52%;">القرار / التوصية المعتمدة</th>
+                    <th style="width:24%;">جهة التنفيذ</th>
+                    <th style="width:18%;">موعد التنفيذ</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="c-center c-bold">1</td>
+              <td>استكمال التقييم التشخيصي وإعداد الخطط التربوية الفردية (IEP) لجميع طلاب البرنامج واعتمادها.</td>
+              <td class="c-center c-green">معلمو التربية الفكرية والمنسق</td>
+              <td class="c-center">الأسبوع 4</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">2</td>
+              <td>دمج طلاب التربية الفكرية في فقرات اليوم الوطني 96 والأنشطة الرياضية والفنية وتكريم المتميزين منهم.</td>
+              <td class="c-center c-green">معلمو التربية الفكرية ورائد النشاط</td>
+              <td class="c-center">الأسبوع 5 ومستمر</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">3</td>
+              <td>عقد لقاءات تعريفية ومتابعة دورية مع أولياء أمور طلاب البرنامج لإشراكهم في الخطة الفردية.</td>
+              <td class="c-center c-green">فريق التربية الفكرية والتوجيه الطلابي</td>
+              <td class="c-center">الأسبوع 6 و 11</td>
+            </tr>
+            
+            <tr>
+              <td class="c-center c-bold">4</td>
+              <td>حصر وتأمين الوسائل التعليمية الحسية والرقمية المساندة بالتنسيق مع إدارة المدرسة ومصادر التعلم.</td>
+              <td class="c-center c-green">منسق البرنامج وإدارة المدرسة</td>
+              <td class="c-center">الأسبوع 5</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="box" style="flex:1;">
+            <div class="box-h">ثالثاً: أسماء وتوقيعات الأعضاء الحاضرين في الاجتماع</div>
+            <div class="box-b" style="padding:5px;">
+              <table class="grid-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th style="width:6%;">م</th>
+                    <th style="width:38%;">اسم العضو الحاضر</th>
+                    <th style="width:32%;">الصفة في اللجنة</th>
+                    <th style="width:24%;">التوقيع</th>
+                  </tr>
+                </thead>
+                <tbody>
+        <tr style="height:8.4mm;background:#F2F8F6;">
+          <td class="c-center c-bold">1</td>
+          <td class="c-bold">أ. خالد فضي الرشيدي</td>
+          <td class="c-center c-green">رئيس اللجنة</td>
+          <td></td>
+        </tr>
+        
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">2</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">وكيل المدرسة (نائب الرئيس)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">3</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">منسق التربية الفكرية (مقرر)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">4</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم تربية فكرية (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">5</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">معلم تربية فكرية (عضو)</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">6</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ممثل التوجيه الطلابي</td>
+              <td></td>
+            </tr>
+            
+            <tr style="height:8.4mm;">
+              <td class="c-center c-bold">7</td>
+              <td><span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></td>
+              <td class="c-center">ولي أمر طالب (عند الحاجة)</td>
+              <td></td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sig-row">
+            <div class="sig-card"><div class="sig-role">مقرر الاجتماع</div><div class="sig-line">الاسم: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span> | التوقيع: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+            <div class="sig-card pr"><div class="sig-role">اعتماد رئيس اللجنة ومدير المدرسة</div><div class="sig-name">أ. خالد فضي الرشيدي</div><div class="sig-line">التوقيع والختم الرسمي: <span class="smart-field sf-md" contenteditable="true" spellcheck="false" title="اضغط للكتابة مباشرة"></span></div></div>
+          </div>
+          
+    <div class="page-footer">
+      <span>متوسطة الخليل بن أحمد الفراهيدي — عيون الجواء (الإدارة العامة للتعليم بمنطقة القصيم)</span>
+      <span>ملف اللجان المدرسية ومحاضر الاجتماعات — 1448هـ</span>
+      <span>صفحة (18) — محضر اجتماع: فريق عمل التربية الخاصة (برنامج التربية الفكرية)</span>
+    </div>
+    
+        </section></div></div>
   </main>
 
 
   <div id="dlModal" class="dl-modal-bg no-print" onclick="if(event.target===this) toggleDownloadsModal()">
     <div class="dl-modal">
       <h2><span>📥 تحميل الملفات الجاهزة (PDF و Word)</span><button type="button" class="dl-close" onclick="toggleDownloadsModal()">×</button></h2>
-      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 12 + الموقع)</a>
+      <a class="dl-a zip" href="downloads/alfarahidi_1448_all_files.zip" download>📦 تحميل الحزمة الكاملة مضغوطة (جميع الملفات الـ 14 + الموقع)</a>
       <div class="dl-item"><strong>1. الخطة التشغيلية المتكاملة 1448هـ (15 صفحة)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/01_operational_plan_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/01_operational_plan_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>2. ملف متابعة تنفيذ الخطة وبرمجة المهام</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/02_plan_followup_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/02_plan_followup_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>3. ملف الشواهد والنماذج (12 نموذجاً)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/03_evidence_and_forms_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/03_evidence_and_forms_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>4. حقيبة المسابقات والبطاقات الطلابية</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/04_student_competitions_kit_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/04_student_competitions_kit_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>5. سجل التقارير والشواهد المنفّذة ف1</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/05_executed_reports_term1_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/05_executed_reports_term1_1448.docx" download>Word</a></span></div>
       <div class="dl-item"><strong>6. ملف التطوير المهني للمعلمين 1448هـ</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/00_professional_development_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/00_professional_development_1448.docx" download>Word</a></span></div>
+      <div class="dl-item"><strong>7. ملف اللجان المدرسية ومحاضر الاجتماعات (8 لجان)</strong><span class="dl-links"><a class="dl-a pdf" href="downloads/06_committees_minutes_1448.pdf" target="_blank">PDF</a><a class="dl-a doc" href="downloads/06_committees_minutes_1448.docx" download>Word</a></span></div>
     </div>
   </div>
 
